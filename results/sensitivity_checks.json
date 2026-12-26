@@ -1,0 +1,651 @@
+{
+  "a70_01_multiverse_reconciliation": {
+    "S08": {
+      "actual": {
+        "n_countries": 74,
+        "min_yrs_rule": 12,
+        "min_early_deaths": 25,
+        "min_late_deaths": 80,
+        "median_yrs": 21.0,
+        "iqr_yrs": [
+          19.0,
+          23.0
+        ],
+        "range_yrs": [
+          13,
+          26
+        ],
+        "early_eapc": 0.16,
+        "late_eapc": -0.034,
+        "delta_rr_pct": 0.237,
+        "delta_lo": -0.131,
+        "delta_hi": 0.608,
+        "delta_p": 0.20739594093596225
+      },
+      "strict_15y_30_100": {
+        "n_countries": 70,
+        "min_yrs_rule": 15,
+        "min_early_deaths": 30,
+        "min_late_deaths": 100,
+        "median_yrs": 21.5,
+        "iqr_yrs": [
+          19.25,
+          23.0
+        ],
+        "range_yrs": [
+          15,
+          26
+        ],
+        "early_eapc": 0.217,
+        "late_eapc": -0.046,
+        "delta_rr_pct": 0.311,
+        "delta_lo": -0.064,
+        "delta_hi": 0.686,
+        "delta_p": 0.10409443610517112
+      }
+    },
+    "S09": {
+      "actual": {
+        "n_countries": 75,
+        "min_yrs_rule": 12,
+        "min_early_deaths": 25,
+        "min_late_deaths": 80,
+        "median_yrs": 22.0,
+        "iqr_yrs": [
+          19.5,
+          23.0
+        ],
+        "range_yrs": [
+          14,
+          23
+        ],
+        "early_eapc": 0.292,
+        "late_eapc": -0.268,
+        "delta_rr_pct": 0.595,
+        "delta_lo": 0.235,
+        "delta_hi": 0.956,
+        "delta_p": 0.0011701047324232643
+      },
+      "strict_15y_30_100": {
+        "n_countries": 74,
+        "min_yrs_rule": 15,
+        "min_early_deaths": 30,
+        "min_late_deaths": 100,
+        "median_yrs": 22.0,
+        "iqr_yrs": [
+          20.0,
+          23.0
+        ],
+        "range_yrs": [
+          15,
+          23
+        ],
+        "early_eapc": 0.306,
+        "late_eapc": -0.266,
+        "delta_rr_pct": 0.607,
+        "delta_lo": 0.244,
+        "delta_hi": 0.972,
+        "delta_p": 0.001041536581574786
+      }
+    },
+    "S10": {
+      "actual": {
+        "n_countries": 71,
+        "min_yrs_rule": 10,
+        "min_early_deaths": 25,
+        "min_late_deaths": 80,
+        "median_yrs": 16.0,
+        "iqr_yrs": [
+          15.0,
+          17.0
+        ],
+        "range_yrs": [
+          10,
+          17
+        ],
+        "early_eapc": 0.637,
+        "late_eapc": -0.655,
+        "delta_rr_pct": 1.326,
+        "delta_lo": 0.942,
+        "delta_hi": 1.712,
+        "delta_p": 1.0476775579890438e-11
+      },
+      "strict_15y_30_100": {
+        "n_countries": 59,
+        "min_yrs_rule": 15,
+        "min_early_deaths": 30,
+        "min_late_deaths": 100,
+        "median_yrs": 16.0,
+        "iqr_yrs": [
+          15.0,
+          17.0
+        ],
+        "range_yrs": [
+          15,
+          17
+        ],
+        "early_eapc": 0.499,
+        "late_eapc": -0.84,
+        "delta_rr_pct": 1.325,
+        "delta_lo": 0.912,
+        "delta_hi": 1.74,
+        "delta_p": 2.7553998746702947e-10
+      }
+    }
+  },
+  "a70_05_uterus_c54_c55_identical_65": {
+    "n_countries": 65,
+    "early_eapc": -2.04,
+    "early_lo": -2.71,
+    "early_hi": -1.36,
+    "early_p": 4.582558495116182e-09,
+    "late_eapc": -0.55,
+    "delta_rr_pct": -1.49,
+    "delta_lo": -1.89,
+    "delta_hi": -1.09,
+    "delta_p": 4.24770346034825e-13,
+    "n_all71_positive_point": 17,
+    "n_all71_sig_positive": 10,
+    "sentinels": {
+      "USA": {
+        "early_eapc": 2.28,
+        "early_lo": 1.98,
+        "early_hi": 2.58,
+        "delta_pct": 0.54,
+        "delta_lo": 0.22,
+        "delta_hi": 0.85,
+        "c54_share_pct": 44.1,
+        "early_deaths_c54_c55": 10896
+      },
+      "CAN": {
+        "early_eapc": 2.12,
+        "early_lo": 1.24,
+        "early_hi": 3.01,
+        "delta_pct": 0.42,
+        "delta_lo": -0.48,
+        "delta_hi": 1.33,
+        "c54_share_pct": 50.4,
+        "early_deaths_c54_c55": 998
+      },
+      "GBR": {
+        "early_eapc": 2.0,
+        "early_lo": 1.16,
+        "early_hi": 2.84,
+        "delta_pct": 0.69,
+        "delta_lo": -0.16,
+        "delta_hi": 1.55,
+        "c54_share_pct": 54.1,
+        "early_deaths_c54_c55": 1230
+      },
+      "MEX": {
+        "early_eapc": 1.62,
+        "early_lo": 1.05,
+        "early_hi": 2.18,
+        "delta_pct": -0.44,
+        "delta_lo": -1.09,
+        "delta_hi": 0.21,
+        "c54_share_pct": 44.2,
+        "early_deaths_c54_c55": 4230
+      },
+      "AUS": {
+        "early_eapc": 1.2,
+        "early_lo": -0.03,
+        "early_hi": 2.44,
+        "delta_pct": -0.25,
+        "delta_lo": -1.49,
+        "delta_hi": 1.02,
+        "c54_share_pct": 62.7,
+        "early_deaths_c54_c55": 448
+      },
+      "JPN": {
+        "early_eapc": 0.96,
+        "early_lo": 0.64,
+        "early_hi": 1.28,
+        "delta_pct": 0.17,
+        "delta_lo": -0.2,
+        "delta_hi": 0.55,
+        "c54_share_pct": 53.9,
+        "early_deaths_c54_c55": 5827
+      },
+      "BRA": {
+        "early_eapc": -2.26,
+        "early_lo": -2.5,
+        "early_hi": -2.02,
+        "delta_pct": -0.9,
+        "delta_lo": -1.19,
+        "delta_hi": -0.61,
+        "c54_share_pct": 16.0,
+        "early_deaths_c54_c55": 15504
+      },
+      "KOR": {
+        "early_eapc": -4.73,
+        "early_lo": -5.79,
+        "early_hi": -3.67,
+        "delta_pct": -1.01,
+        "delta_lo": -2.38,
+        "delta_hi": 0.39,
+        "c54_share_pct": 48.8,
+        "early_deaths_c54_c55": 1532
+      },
+      "DEU": {
+        "early_eapc": -1.98,
+        "early_lo": -2.84,
+        "early_hi": -1.12,
+        "delta_pct": -1.17,
+        "delta_lo": -2.06,
+        "delta_hi": -0.28,
+        "c54_share_pct": 36.2,
+        "early_deaths_c54_c55": 1593
+      },
+      "FRA": {
+        "early_eapc": -2.26,
+        "early_lo": -2.84,
+        "early_hi": -1.68,
+        "delta_pct": -1.81,
+        "delta_lo": -2.42,
+        "delta_hi": -1.2,
+        "c54_share_pct": 13.8,
+        "early_deaths_c54_c55": 2430
+      }
+    }
+  },
+  "a70_09_apc_panels_and_sens": {
+    "inc40_11_panels": [
+      {
+        "iso3": "CAN",
+        "n_registries": 1,
+        "registry_ids": "12400099",
+        "registry_labels": "Canada (Excl Nova Scotia, Northwest Territories, Nunavut, Quebec and Yukon)",
+        "panel_start": 1978,
+        "panel_end": 2017,
+        "panel_years": 40
+      },
+      {
+        "iso3": "CHE",
+        "n_registries": 1,
+        "registry_ids": "75600299",
+        "registry_labels": "Switzerland, Geneva",
+        "panel_start": 1973,
+        "panel_end": 2017,
+        "panel_years": 45
+      },
+      {
+        "iso3": "CRI",
+        "n_registries": 1,
+        "registry_ids": "18800099",
+        "registry_labels": "Costa Rica",
+        "panel_start": 1982,
+        "panel_end": 2016,
+        "panel_years": 35
+      },
+      {
+        "iso3": "DEU",
+        "n_registries": 1,
+        "registry_ids": "27603099",
+        "registry_labels": "Germany, Saarland",
+        "panel_start": 1973,
+        "panel_end": 2017,
+        "panel_years": 45
+      },
+      {
+        "iso3": "DNK",
+        "n_registries": 1,
+        "registry_ids": "20800099",
+        "registry_labels": "Denmark",
+        "panel_start": 1953,
+        "panel_end": 2017,
+        "panel_years": 65
+      },
+      {
+        "iso3": "GBR",
+        "n_registries": 2,
+        "registry_ids": "82600199,82602099",
+        "registry_labels": "UK, England; UK, Scotland",
+        "panel_start": 1978,
+        "panel_end": 2017,
+        "panel_years": 40
+      },
+      {
+        "iso3": "ISL",
+        "n_registries": 1,
+        "registry_ids": "35200099",
+        "registry_labels": "Iceland",
+        "panel_start": 1958,
+        "panel_end": 2017,
+        "panel_years": 60
+      },
+      {
+        "iso3": "ISR",
+        "n_registries": 1,
+        "registry_ids": "37600099",
+        "registry_labels": "Israel",
+        "panel_start": 1963,
+        "panel_end": 2017,
+        "panel_years": 55
+      },
+      {
+        "iso3": "JPN",
+        "n_registries": 1,
+        "registry_ids": "39200299",
+        "registry_labels": "Japan, Miyagi Prefecture",
+        "panel_start": 1978,
+        "panel_end": 2017,
+        "panel_years": 40
+      },
+      {
+        "iso3": "NOR",
+        "n_registries": 1,
+        "registry_ids": "57800099",
+        "registry_labels": "Norway",
+        "panel_start": 1953,
+        "panel_end": 2017,
+        "panel_years": 65
+      },
+      {
+        "iso3": "USA",
+        "n_registries": 1,
+        "registry_ids": "84002099",
+        "registry_labels": "USA, SEER (9 registries)",
+        "panel_start": 1978,
+        "panel_end": 2017,
+        "panel_years": 40
+      }
+    ],
+    "mort25_n62_period_full5_counts": {
+      "2000-2004": 50,
+      "2005-2009": 56,
+      "2010-2014": 60,
+      "2015-2019": 59,
+      "2020-2024": 21
+    },
+    "mort25_crc_sensitivities": {
+      "complete_25of25_2000_2024": {
+        "n_countries": 15,
+        "net_drift_pct": -0.8,
+        "bands": {
+          "30-34": [
+            0.39,
+            -0.15,
+            0.93
+          ],
+          "35-39": [
+            0.07,
+            -0.28,
+            0.41
+          ],
+          "40-44": [
+            -0.53,
+            -1.02,
+            -0.04
+          ],
+          "45-49": [
+            -1.21,
+            -1.57,
+            -0.83
+          ],
+          "50-54": [
+            -1.45,
+            -1.66,
+            -1.24
+          ]
+        }
+      },
+      "high_cov_ge4y_each_period_2000_2024": {
+        "n_countries": 36,
+        "net_drift_pct": -0.4,
+        "bands": {
+          "30-34": [
+            0.78,
+            0.42,
+            1.14
+          ],
+          "35-39": [
+            1.09,
+            0.57,
+            1.61
+          ],
+          "40-44": [
+            0.61,
+            0.18,
+            1.05
+          ],
+          "45-49": [
+            -0.14,
+            -0.51,
+            0.23
+          ],
+          "50-54": [
+            -0.57,
+            -0.87,
+            -0.28
+          ]
+        }
+      },
+      "complete_20of20_2000_2019": {
+        "n_countries": 44,
+        "net_drift_pct": -0.5,
+        "bands": {
+          "30-34": [
+            0.71,
+            0.35,
+            1.06
+          ],
+          "35-39": [
+            0.76,
+            0.17,
+            1.36
+          ],
+          "40-44": [
+            0.41,
+            -0.1,
+            0.92
+          ],
+          "45-49": [
+            -0.29,
+            -0.82,
+            0.24
+          ],
+          "50-54": [
+            -0.82,
+            -1.14,
+            -0.49
+          ]
+        }
+      }
+    }
+  },
+  "a70_10_s4_missing_years": {
+    "AUS": {
+      "span": "1998-2017",
+      "n_years": 19,
+      "missing_in_ci5": [],
+      "missing_in_who": [
+        2005
+      ]
+    },
+    "PHL": {
+      "span": "1999-2017",
+      "n_years": 14,
+      "missing_in_ci5": [],
+      "missing_in_who": [
+        2004,
+        2005,
+        2012,
+        2013,
+        2015
+      ]
+    },
+    "THA": {
+      "span": "1994-2017",
+      "n_years": 23,
+      "missing_in_ci5": [],
+      "missing_in_who": [
+        2001
+      ]
+    }
+  },
+  "a70_12_quadrant_bootstrap_1000": {
+    "Colorectum": {
+      "Q1": 75.8,
+      "Q2": 0.0,
+      "Q3": 24.2,
+      "Q4": 0.0
+    },
+    "Pancreas": {
+      "Q1": 12.1,
+      "Q2": 0.1,
+      "Q3": 85.5,
+      "Q4": 2.3
+    },
+    "Corpus_uteri": {
+      "Q1": 99.1,
+      "Q2": 0.0,
+      "Q3": 0.8,
+      "Q4": 0.1
+    },
+    "Liver": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 2.2,
+      "Q4": 97.8
+    },
+    "Gallbladder": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 7.0,
+      "Q4": 93.0
+    },
+    "Thyroid": {
+      "Q1": 0.4,
+      "Q2": 99.6,
+      "Q3": 0.0,
+      "Q4": 0.0
+    },
+    "Kidney": {
+      "Q1": 0.0,
+      "Q2": 75.7,
+      "Q3": 24.3,
+      "Q4": 0.0
+    },
+    "Prostate": {
+      "Q1": 0.2,
+      "Q2": 95.6,
+      "Q3": 4.2,
+      "Q4": 0.0
+    },
+    "Melanoma": {
+      "Q1": 0.0,
+      "Q2": 45.1,
+      "Q3": 54.9,
+      "Q4": 0.0
+    },
+    "Testis": {
+      "Q1": 31.3,
+      "Q2": 63.5,
+      "Q3": 5.2,
+      "Q4": 0.0
+    },
+    "Breast": {
+      "Q1": 0.0,
+      "Q2": 0.6,
+      "Q3": 99.4,
+      "Q4": 0.0
+    },
+    "Ovary": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "Q4": 100.0
+    },
+    "NHL": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 98.0,
+      "Q4": 2.0
+    },
+    "Hodgkin": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 99.9,
+      "Q4": 0.1
+    },
+    "Myeloma": {
+      "Q1": 0.3,
+      "Q2": 81.7,
+      "Q3": 18.0,
+      "Q4": 0.0
+    },
+    "Leukaemia": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 92.0,
+      "Q4": 8.0
+    },
+    "Lung": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "Q4": 100.0
+    },
+    "Larynx": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "Q4": 100.0
+    },
+    "Stomach": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "Q4": 100.0
+    },
+    "Oesophagus": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "Q4": 100.0
+    },
+    "Cervix": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 0.8,
+      "Q4": 99.2
+    },
+    "Bladder": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "Q4": 100.0
+    },
+    "Oral_pharynx": {
+      "Q1": 0.0,
+      "Q2": 0.0,
+      "Q3": 0.0,
+      "Q4": 100.0
+    },
+    "Brain_CNS": {
+      "Q1": 0.8,
+      "Q2": 0.0,
+      "Q3": 3.3,
+      "Q4": 95.9
+    }
+  },
+  "a70_13_crc_crr_tests": {
+    "omnibus_wald_chi2": null,
+    "omnibus_wald_df": null,
+    "omnibus_wald_p": null,
+    "coh_1982": {
+      "coh_idx": 16,
+      "cohort_year": 1982,
+      "log_crr": 0.520897805983462,
+      "se_log_crr": 0.061985339620992654,
+      "crr": 1.683538462293945,
+      "crr_lo": 1.4909396224971947,
+      "crr_hi": 1.901017124540464,
+      "n_cells": 3,
+      "n_events": 4872.0
+    },
+    "indiv_1982_z": 8.4,
+    "indiv_1982_p": 4.3369628498220487e-17
+  }
+}
