@@ -1,0 +1,112 @@
+{
+  "total_files": 21,
+  "code_files": 6,
+  "results_files": 15,
+  "files": [
+    {
+      "path": "code/01_download_full_data.py",
+      "bytes": 11827,
+      "sha256": "720855721b6208e4574f69bd75c647175f0e6ac18797a810daef319707f75565"
+    },
+    {
+      "path": "code/02_analyze_p24.py",
+      "bytes": 74617,
+      "sha256": "ca9e01b7b6ec5a4645bcd84fd0572a5408d89150732929a40e44949979b153db"
+    },
+    {
+      "path": "code/02b_r_p24_verify.R",
+      "bytes": 16247,
+      "sha256": "9658c333e6d80c5480b416e305dcb24a3c85d9ebaa4c750674eb84ca0905c4c2"
+    },
+    {
+      "path": "code/04_make_figures.py",
+      "bytes": 39228,
+      "sha256": "5b93dd3f0e39c1f43e8a3617927274c87b6aed5f8a98c40444371d3d5d33c8a0"
+    },
+    {
+      "path": "code/p24_data_loader.py",
+      "bytes": 30957,
+      "sha256": "75941d0e553d62ddec28d05ea767423a4c2045cc5e230fd47f11d0a171bb3d7e"
+    },
+    {
+      "path": "code/p24_stats_core.py",
+      "bytes": 15046,
+      "sha256": "b21a710d30811fccb0f5beb35d460384948ab3d07bf0ede954979d9d94e1cfcf"
+    },
+    {
+      "path": "results/country_panel_table.csv",
+      "bytes": 6756,
+      "sha256": "bc94c9c0f5fae0eec12e131e302d8f74aaa7bad52bae05fd268f36f7beee134e"
+    },
+    {
+      "path": "results/master_results.json",
+      "bytes": 912026,
+      "sha256": "7b074d3d19149bf159eaca72e35559879fc85c83e892b6e3e9def088e66ad1d8"
+    },
+    {
+      "path": "results/multiverse_20specs.csv",
+      "bytes": 3804,
+      "sha256": "5ac4e15d939b1bd56cd981d98e219cc206af22027830f155aa50a4b83eb14130"
+    },
+    {
+      "path": "results/paired_imdi_summary.csv",
+      "bytes": 11603,
+      "sha256": "fc0d379823c6bcc9dcea6e1c86f20721817f53335be1040eefc7b25d059ead55"
+    },
+    {
+      "path": "results/r_cross_verification.json",
+      "bytes": 46855,
+      "sha256": "3c340e41bf8998a94eccdcbff05a613038b78c9da22b9a6dea84ce9727f0c622"
+    },
+    {
+      "path": "results/r_verify_inputs/m1_coding_sensitivities.csv",
+      "bytes": 29577,
+      "sha256": "53fa78e2e9f7db78ebc6a24626b93a22fd58e4970518767889b03d6e3af59f04"
+    },
+    {
+      "path": "results/r_verify_inputs/m1_country_site_eapc.csv",
+      "bytes": 786898,
+      "sha256": "9456d24cb2b52d1118946ae02e89971446de674764bf73654f05a84aa372d48c"
+    },
+    {
+      "path": "results/r_verify_inputs/m1_quasipoisson_sample.csv",
+      "bytes": 412907,
+      "sha256": "f9990aabd728239262a4cf1a6e2630d4c353e65470018d142c128f282adfb268"
+    },
+    {
+      "path": "results/r_verify_inputs/m2_apc_lexis.csv",
+      "bytes": 78302,
+      "sha256": "75c590057b176983b3844884c7335df67f05d402da49bf6d898f576e8863f196"
+    },
+    {
+      "path": "results/r_verify_inputs/m3_oecd_validation.csv",
+      "bytes": 38741,
+      "sha256": "f594def146d7d4e0d42e4823aa306aeb79e96b5200a41f21327c6284637ea077"
+    },
+    {
+      "path": "results/r_verify_inputs/m3_paired_imdi.csv",
+      "bytes": 650575,
+      "sha256": "2a98e295e3658d6002afd749a08243b31516193fb4c789acdc1011f1a4d43de3"
+    },
+    {
+      "path": "results/r_verify_inputs/m4_ecological_panel.csv",
+      "bytes": 90392,
+      "sha256": "7740453945cf26b3c9c958a48518c16d1ff481c12e7e87ae7dc2141b54952ada"
+    },
+    {
+      "path": "results/r_verify_inputs/m5_covid_oe_sample.csv",
+      "bytes": 1992,
+      "sha256": "1e3ee4b83752e0407c3f94e843f940871549edecd9a035423d3d28499920d035"
+    },
+    {
+      "path": "results/r_verify_inputs/m5_covid_raw_panel.csv",
+      "bytes": 36868,
+      "sha256": "cf82eb6e66154a25f78b0098433a5b14fef3e898921ae98091ef2be4ce6e9c08"
+    },
+    {
+      "path": "results/site_mortality_summary.csv",
+      "bytes": 15070,
+      "sha256": "63d3db00c0cdea0a68f7ab684f0c444a8f1d8f2aed0ac58245d65e2f97fcb781"
+    }
+  ]
+}

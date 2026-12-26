@@ -1,0 +1,2169 @@
+{
+  "r_version": "R version 4.5.3 (2026-03-11)",
+  "n_checks": 240,
+  "n_pass": 240,
+  "n_fail": 0,
+  "max_abs_diff": 9.667e-07,
+  "checks": [
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Colorectum_early_eapc",
+      "py": 0.752,
+      "r": 0.752,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Colorectum_early_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 1.998e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Colorectum_late_eapc",
+      "py": -2.1792,
+      "r": -2.1792,
+      "abs_diff": 3.3751e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Colorectum_late_se",
+      "py": 0.001,
+      "r": 0.001,
+      "abs_diff": 2.6625e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "GBR_Colorectum_early_eapc",
+      "py": 2.1306,
+      "r": 2.1306,
+      "abs_diff": 2.2204e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "GBR_Colorectum_early_se",
+      "py": 0.0027,
+      "r": 0.0027,
+      "abs_diff": 8.5001e-10,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "GBR_Colorectum_late_eapc",
+      "py": -1.6867,
+      "r": -1.6867,
+      "abs_diff": 2.8866e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "GBR_Colorectum_late_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 1.83e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "JPN_Colorectum_early_eapc",
+      "py": -1.377,
+      "r": -1.377,
+      "abs_diff": 5.5511e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "JPN_Colorectum_early_se",
+      "py": 0.0007,
+      "r": 0.0007,
+      "abs_diff": 1.1407e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "JPN_Colorectum_late_eapc",
+      "py": -0.7709,
+      "r": -0.7709,
+      "abs_diff": 2.2649e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "JPN_Colorectum_late_se",
+      "py": 0.0004,
+      "r": 0.0004,
+      "abs_diff": 1.7827e-10,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "BRA_Colorectum_early_eapc",
+      "py": 1.5784,
+      "r": 1.5784,
+      "abs_diff": 4.4409e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "BRA_Colorectum_early_se",
+      "py": 0.0007,
+      "r": 0.0007,
+      "abs_diff": 9.7049e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "BRA_Colorectum_late_eapc",
+      "py": 1.4026,
+      "r": 1.4026,
+      "abs_diff": 2.1627e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "BRA_Colorectum_late_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 5.5594e-10,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "KOR_Thyroid_early_eapc",
+      "py": -3.6421,
+      "r": -3.6421,
+      "abs_diff": 7.7716e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "KOR_Thyroid_early_se",
+      "py": 0.0071,
+      "r": 0.0071,
+      "abs_diff": 2.4778e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "KOR_Thyroid_late_eapc",
+      "py": -3.6504,
+      "r": -3.6504,
+      "abs_diff": 1.7319e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "KOR_Thyroid_late_se",
+      "py": 0.0023,
+      "r": 0.0023,
+      "abs_diff": 1.5691e-10,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Pancreas_early_eapc",
+      "py": -0.7385,
+      "r": -0.7385,
+      "abs_diff": 1.1102e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Pancreas_early_se",
+      "py": 0.0008,
+      "r": 0.0008,
+      "abs_diff": 8.556e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Pancreas_late_eapc",
+      "py": 0.2993,
+      "r": 0.2993,
+      "abs_diff": 5.2625e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Pancreas_late_se",
+      "py": 0.0003,
+      "r": 0.0003,
+      "abs_diff": 1.4307e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Corpus_uteri_early_eapc",
+      "py": 3.9868,
+      "r": 3.9868,
+      "abs_diff": 8.8818e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Corpus_uteri_early_se",
+      "py": 0.0024,
+      "r": 0.0024,
+      "abs_diff": 4.3903e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Corpus_uteri_late_eapc",
+      "py": 3.0753,
+      "r": 3.0753,
+      "abs_diff": 8.4377e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Corpus_uteri_late_se",
+      "py": 0.0013,
+      "r": 0.0013,
+      "abs_diff": 4.6735e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Lung_early_eapc",
+      "py": -5.4274,
+      "r": -5.4274,
+      "abs_diff": 1.3323e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Lung_early_se",
+      "py": 0.0015,
+      "r": 0.0015,
+      "abs_diff": 1.2029e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Lung_late_eapc",
+      "py": -3.161,
+      "r": -3.161,
+      "abs_diff": 6.1062e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_QuasiPoisson",
+      "metric": "USA_Lung_late_se",
+      "py": 0.0008,
+      "r": 0.0008,
+      "abs_diff": 6.6045e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Colorectum_early_eapc",
+      "py": 0.2584,
+      "r": 0.2584,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Colorectum_late_eapc",
+      "py": -0.284,
+      "r": -0.284,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Colorectum_delta_rr",
+      "py": 0.5689,
+      "r": 0.5689,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Pancreas_early_eapc",
+      "py": -0.4945,
+      "r": -0.4945,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Pancreas_late_eapc",
+      "py": 0.6635,
+      "r": 0.6635,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Pancreas_delta_rr",
+      "py": -1.1996,
+      "r": -1.1996,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Corpus_uteri_early_eapc",
+      "py": 0.9334,
+      "r": 0.9334,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Corpus_uteri_late_eapc",
+      "py": 1.7905,
+      "r": 1.7905,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Corpus_uteri_delta_rr",
+      "py": -0.8926,
+      "r": -0.8926,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Liver_early_eapc",
+      "py": -1.5993,
+      "r": -1.5993,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Liver_late_eapc",
+      "py": -0.2816,
+      "r": -0.2816,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Liver_delta_rr",
+      "py": -1.4515,
+      "r": -1.4515,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Gallbladder_early_eapc",
+      "py": -1.0463,
+      "r": -1.0463,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Gallbladder_late_eapc",
+      "py": -1.2849,
+      "r": -1.2849,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Gallbladder_delta_rr",
+      "py": 0.2047,
+      "r": 0.2047,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Thyroid_early_eapc",
+      "py": -0.8041,
+      "r": -0.8041,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Thyroid_late_eapc",
+      "py": -0.6184,
+      "r": -0.6184,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Thyroid_delta_rr",
+      "py": -0.1721,
+      "r": -0.1721,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Kidney_early_eapc",
+      "py": -1.3877,
+      "r": -1.3877,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Kidney_late_eapc",
+      "py": -0.3183,
+      "r": -0.3183,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Kidney_delta_rr",
+      "py": -1.0942,
+      "r": -1.0942,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Prostate_early_eapc",
+      "py": -1.9079,
+      "r": -1.9079,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Prostate_late_eapc",
+      "py": -0.8465,
+      "r": -0.8465,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Prostate_delta_rr",
+      "py": -1.0709,
+      "r": -1.0709,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Melanoma_early_eapc",
+      "py": -1.6282,
+      "r": -1.6282,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Melanoma_late_eapc",
+      "py": 0.092,
+      "r": 0.092,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Melanoma_delta_rr",
+      "py": -1.7949,
+      "r": -1.7949,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Testis_early_eapc",
+      "py": 0.0045,
+      "r": 0.0045,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Testis_late_eapc",
+      "py": -0.4664,
+      "r": -0.4664,
+      "abs_diff": 1.1102e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Testis_delta_rr",
+      "py": 0.4546,
+      "r": 0.4546,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Breast_early_eapc",
+      "py": -0.9776,
+      "r": -0.9776,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Breast_late_eapc",
+      "py": -0.1684,
+      "r": -0.1684,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Breast_delta_rr",
+      "py": -0.7843,
+      "r": -0.7843,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Ovary_early_eapc",
+      "py": -0.9956,
+      "r": -0.9956,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Ovary_late_eapc",
+      "py": -0.1682,
+      "r": -0.1682,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Ovary_delta_rr",
+      "py": -0.8784,
+      "r": -0.8784,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "NHL_early_eapc",
+      "py": -1.9093,
+      "r": -1.9093,
+      "abs_diff": 1.1102e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "NHL_late_eapc",
+      "py": -0.475,
+      "r": -0.475,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "NHL_delta_rr",
+      "py": -1.4965,
+      "r": -1.4965,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Hodgkin_early_eapc",
+      "py": -2.8905,
+      "r": -2.8905,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Hodgkin_late_eapc",
+      "py": -1.8236,
+      "r": -1.8236,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Hodgkin_delta_rr",
+      "py": -1.1994,
+      "r": -1.1994,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Myeloma_early_eapc",
+      "py": -1.2425,
+      "r": -1.2425,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Myeloma_late_eapc",
+      "py": 0.1454,
+      "r": 0.1454,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Myeloma_delta_rr",
+      "py": -1.2203,
+      "r": -1.2203,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Leukaemia_early_eapc",
+      "py": -1.9279,
+      "r": -1.9279,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Leukaemia_late_eapc",
+      "py": -0.9148,
+      "r": -0.9148,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Leukaemia_delta_rr",
+      "py": -1.0793,
+      "r": -1.0793,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Lung_early_eapc",
+      "py": -3.5262,
+      "r": -3.5262,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Lung_late_eapc",
+      "py": -1.1225,
+      "r": -1.1225,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Lung_delta_rr",
+      "py": -2.4313,
+      "r": -2.4313,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Larynx_early_eapc",
+      "py": -5.5797,
+      "r": -5.5797,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Larynx_late_eapc",
+      "py": -2.5356,
+      "r": -2.5356,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Larynx_delta_rr",
+      "py": -3.1781,
+      "r": -3.1781,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Stomach_early_eapc",
+      "py": -2.3462,
+      "r": -2.3462,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Stomach_late_eapc",
+      "py": -2.9156,
+      "r": -2.9156,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Stomach_delta_rr",
+      "py": 0.5181,
+      "r": 0.5181,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Oesophagus_early_eapc",
+      "py": -2.3835,
+      "r": -2.3835,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Oesophagus_late_eapc",
+      "py": -1.271,
+      "r": -1.271,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Oesophagus_delta_rr",
+      "py": -1.2554,
+      "r": -1.2554,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Cervix_early_eapc",
+      "py": -1.0736,
+      "r": -1.0736,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Cervix_late_eapc",
+      "py": -1.1309,
+      "r": -1.1309,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Cervix_delta_rr",
+      "py": 0.0442,
+      "r": 0.0442,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Bladder_early_eapc",
+      "py": -1.8809,
+      "r": -1.8809,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Bladder_late_eapc",
+      "py": -1.0267,
+      "r": -1.0267,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Bladder_delta_rr",
+      "py": -0.8531,
+      "r": -0.8531,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Oral_pharynx_early_eapc",
+      "py": -2.3813,
+      "r": -2.3813,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Oral_pharynx_late_eapc",
+      "py": -0.5823,
+      "r": -0.5823,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Oral_pharynx_delta_rr",
+      "py": -1.8253,
+      "r": -1.8253,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Brain_CNS_early_eapc",
+      "py": -0.592,
+      "r": -0.592,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Brain_CNS_late_eapc",
+      "py": 0.1493,
+      "r": 0.1493,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1_DL_Meta",
+      "metric": "Brain_CNS_delta_rr",
+      "py": -0.702,
+      "r": -0.702,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Colorectum_net_drift",
+      "py": 1.3166,
+      "r": 1.3166,
+      "abs_diff": 3.0289e-10,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Colorectum_wald_chi2",
+      "py": 441.9973,
+      "r": 441.9973,
+      "abs_diff": 9.9917e-08,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Colorectum_crr_1980vs1950",
+      "py": 1.3054,
+      "r": 1.3054,
+      "abs_diff": 1.0284e-11,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Colorectum_net_drift",
+      "py": -0.6896,
+      "r": -0.6896,
+      "abs_diff": 5.6299e-11,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Colorectum_wald_chi2",
+      "py": 465.3803,
+      "r": 465.3803,
+      "abs_diff": 8.3226e-09,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Colorectum_crr_1980vs1950",
+      "py": 1.2136,
+      "r": 1.2136,
+      "abs_diff": 1.6126e-11,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Pancreas_net_drift",
+      "py": 0.7193,
+      "r": 0.7193,
+      "abs_diff": 1.5099e-12,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Pancreas_wald_chi2",
+      "py": 112.8166,
+      "r": 112.8166,
+      "abs_diff": 3.4728e-07,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Pancreas_crr_1980vs1950",
+      "py": 0.933,
+      "r": 0.933,
+      "abs_diff": 6.2172e-15,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Pancreas_net_drift",
+      "py": -0.4604,
+      "r": -0.4604,
+      "abs_diff": 1.8097e-12,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Pancreas_wald_chi2",
+      "py": 2112.8745,
+      "r": 2112.8745,
+      "abs_diff": 1.4779e-09,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Pancreas_crr_1980vs1950",
+      "py": 0.8549,
+      "r": 0.8549,
+      "abs_diff": 6.6891e-13,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Corpus_uteri_net_drift",
+      "py": 1.4089,
+      "r": 1.4089,
+      "abs_diff": 1.1744e-10,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Corpus_uteri_wald_chi2",
+      "py": 172.003,
+      "r": 172.003,
+      "abs_diff": 9.6589e-08,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Corpus_uteri_crr_1980vs1950",
+      "py": 0.9576,
+      "r": 0.9576,
+      "abs_diff": 2.2304e-11,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Corpus_uteri_net_drift",
+      "py": -3.9047,
+      "r": -3.9047,
+      "abs_diff": 8.2157e-13,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Corpus_uteri_wald_chi2",
+      "py": 197.6811,
+      "r": 197.6811,
+      "abs_diff": 1.782e-11,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Corpus_uteri_crr_1980vs1950",
+      "py": 0.6591,
+      "r": 0.6591,
+      "abs_diff": 3.6637e-15,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Thyroid_net_drift",
+      "py": 3.9973,
+      "r": 3.9973,
+      "abs_diff": 4.5564e-11,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Thyroid_wald_chi2",
+      "py": 263.2689,
+      "r": 263.2689,
+      "abs_diff": 9.667e-07,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Thyroid_crr_1980vs1950",
+      "py": 1.1586,
+      "r": 1.1586,
+      "abs_diff": 6.4666e-12,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Kidney_net_drift",
+      "py": 2.4338,
+      "r": 2.4338,
+      "abs_diff": 1.7542e-12,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Kidney_wald_chi2",
+      "py": 374.2293,
+      "r": 374.2293,
+      "abs_diff": 1.67e-08,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Kidney_crr_1980vs1950",
+      "py": 1.1287,
+      "r": 1.1287,
+      "abs_diff": 3.7748e-15,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Breast_net_drift",
+      "py": 1.1047,
+      "r": 1.1047,
+      "abs_diff": 1.0769e-11,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Breast_wald_chi2",
+      "py": 101.9777,
+      "r": 101.9777,
+      "abs_diff": 6.2394e-10,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Breast_crr_1980vs1950",
+      "py": 0.8446,
+      "r": 0.8446,
+      "abs_diff": 1.5576e-13,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Lung_net_drift",
+      "py": -1.058,
+      "r": -1.058,
+      "abs_diff": 5.3291e-13,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Lung_wald_chi2",
+      "py": 1643.2514,
+      "r": 1643.2514,
+      "abs_diff": 1.7508e-11,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Lung_crr_1980vs1950",
+      "py": 0.734,
+      "r": 0.734,
+      "abs_diff": 1.088e-14,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Lung_net_drift",
+      "py": -1.8506,
+      "r": -1.8506,
+      "abs_diff": 1.5543e-13,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Lung_wald_chi2",
+      "py": 1095.3966,
+      "r": 1095.3966,
+      "abs_diff": 2.2374e-10,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort45_Lung_crr_1980vs1950",
+      "py": 0.6548,
+      "r": 0.6548,
+      "abs_diff": 4.7407e-14,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M3_Paired_IMDI",
+      "metric": "Thyroid_early_imdi_pp",
+      "py": 6.7004,
+      "r": 6.7004,
+      "abs_diff": 1.7764e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_Paired_IMDI",
+      "metric": "Kidney_early_imdi_pp",
+      "py": 3.6748,
+      "r": 3.6748,
+      "abs_diff": 4.4409e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_Paired_IMDI",
+      "metric": "Prostate_early_imdi_pp",
+      "py": 5.7453,
+      "r": 5.7453,
+      "abs_diff": 8.8818e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_Paired_IMDI",
+      "metric": "Melanoma_early_imdi_pp",
+      "py": 3.0449,
+      "r": 3.0449,
+      "abs_diff": 4.4409e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_Paired_IMDI",
+      "metric": "Colorectum_early_imdi_pp",
+      "py": 1.5866,
+      "r": 1.5866,
+      "abs_diff": 4.4409e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_Paired_IMDI",
+      "metric": "Pancreas_early_imdi_pp",
+      "py": 1.8604,
+      "r": 1.8604,
+      "abs_diff": 6.6613e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_Paired_IMDI",
+      "metric": "Corpus_uteri_early_imdi_pp",
+      "py": 0.644,
+      "r": 0.644,
+      "abs_diff": 3.3307e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_Paired_IMDI",
+      "metric": "Breast_early_imdi_pp",
+      "py": 2.5735,
+      "r": 2.5735,
+      "abs_diff": 4.4409e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_Paired_IMDI",
+      "metric": "Lung_early_imdi_pp",
+      "py": 1.2338,
+      "r": 1.2338,
+      "abs_diff": 2.2204e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "Q2_Overdiagnosis_spearman_imdi",
+      "py": 0.2233,
+      "r": 0.2233,
+      "abs_diff": 2.7756e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "Q1_True_Etiologic_spearman_imdi",
+      "py": 0.2534,
+      "r": 0.2534,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "Q3_Treatment_Offset_spearman_imdi",
+      "py": 0.1122,
+      "r": 0.1122,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "Q4_Prevention_Decline_spearman_imdi",
+      "py": 0.2293,
+      "r": 0.2293,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Thyroid_spearman_imdi",
+      "py": 0.0385,
+      "r": 0.0385,
+      "abs_diff": 6.9389e-18,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Thyroid_spearman_mir",
+      "py": -0.3777,
+      "r": -0.3777,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Thyroid_spearman_asir",
+      "py": 0.1569,
+      "r": 0.1569,
+      "abs_diff": 2.7756e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Kidney_spearman_imdi",
+      "py": 0.3126,
+      "r": 0.3126,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Kidney_spearman_mir",
+      "py": -0.5977,
+      "r": -0.5977,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Kidney_spearman_asir",
+      "py": 0.2497,
+      "r": 0.2497,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Prostate_spearman_imdi",
+      "py": 0.002,
+      "r": 0.002,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Prostate_spearman_mir",
+      "py": -0.3409,
+      "r": -0.3409,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Prostate_spearman_asir",
+      "py": 0.1532,
+      "r": 0.1532,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Melanoma_spearman_imdi",
+      "py": 0.1675,
+      "r": 0.1675,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Melanoma_spearman_mir",
+      "py": -0.3383,
+      "r": -0.3383,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Melanoma_spearman_asir",
+      "py": 0.1467,
+      "r": 0.1467,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Colorectum_spearman_imdi",
+      "py": 0.2151,
+      "r": 0.2151,
+      "abs_diff": 2.7756e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Colorectum_spearman_mir",
+      "py": -0.5906,
+      "r": -0.5906,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Colorectum_spearman_asir",
+      "py": 0.4061,
+      "r": 0.4061,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Pancreas_spearman_imdi",
+      "py": 0.3607,
+      "r": 0.3607,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Pancreas_spearman_mir",
+      "py": -0.2375,
+      "r": -0.2375,
+      "abs_diff": 2.7756e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Pancreas_spearman_asir",
+      "py": 0.561,
+      "r": 0.561,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Corpus_uteri_spearman_imdi",
+      "py": 0.1973,
+      "r": 0.1973,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Corpus_uteri_spearman_mir",
+      "py": -0.2294,
+      "r": -0.2294,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Corpus_uteri_spearman_asir",
+      "py": 0.3839,
+      "r": 0.3839,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Breast_spearman_imdi",
+      "py": 0.1998,
+      "r": 0.1998,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Breast_spearman_mir",
+      "py": -0.6004,
+      "r": -0.6004,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Breast_spearman_asir",
+      "py": 0.439,
+      "r": 0.439,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Lung_spearman_imdi",
+      "py": 0.2025,
+      "r": 0.2025,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Lung_spearman_mir",
+      "py": -0.6256,
+      "r": -0.6256,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Lung_spearman_asir",
+      "py": 0.3459,
+      "r": 0.3459,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Brain_CNS_spearman_imdi",
+      "py": 0.0126,
+      "r": 0.0126,
+      "abs_diff": 1.7347e-18,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Brain_CNS_spearman_mir",
+      "py": -0.3262,
+      "r": -0.3262,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M3_OECD_CTMRI",
+      "metric": "site_Brain_CNS_spearman_asir",
+      "py": 0.0301,
+      "r": 0.0301,
+      "abs_diff": 3.4694e-18,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Q1_Metabolic_Composite_Mort_obesity_beta1sd",
+      "py": 0.068,
+      "r": 0.068,
+      "abs_diff": 1.5266e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Q1_Metabolic_Composite_Mort_obesity_se1sd",
+      "py": 0.2678,
+      "r": 0.2678,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Q1_Metabolic_Composite_Mort_smoking_beta1sd",
+      "py": -0.1516,
+      "r": -0.1516,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Q1_Metabolic_Composite_Mort_r2",
+      "py": 0.195,
+      "r": 0.195,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Q1_Metabolic_Composite_Mort_log_gdp_beta1sd",
+      "py": 0.5913,
+      "r": 0.5913,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Q1_Metabolic_Composite_Mort_r2",
+      "py": 0.332,
+      "r": 0.332,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Colorectum_obesity_beta1sd",
+      "py": -0.0309,
+      "r": -0.0309,
+      "abs_diff": 5.6899e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Colorectum_obesity_se1sd",
+      "py": 0.2266,
+      "r": 0.2266,
+      "abs_diff": 1.6653e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Colorectum_smoking_beta1sd",
+      "py": -0.3064,
+      "r": -0.3064,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Colorectum_r2",
+      "py": 0.3031,
+      "r": 0.3031,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Colorectum_log_gdp_beta1sd",
+      "py": 0.9679,
+      "r": 0.9679,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Colorectum_r2",
+      "py": 0.4166,
+      "r": 0.4166,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Colorectum_obesity_beta1sd",
+      "py": 0.0578,
+      "r": 0.0578,
+      "abs_diff": 1.3878e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Colorectum_smoking_beta1sd",
+      "py": 0.0895,
+      "r": 0.0895,
+      "abs_diff": 1.3878e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Pancreas_obesity_beta1sd",
+      "py": -0.1673,
+      "r": -0.1673,
+      "abs_diff": 7.2164e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Pancreas_obesity_se1sd",
+      "py": 0.1922,
+      "r": 0.1922,
+      "abs_diff": 1.3878e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Pancreas_smoking_beta1sd",
+      "py": -0.3437,
+      "r": -0.3437,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Pancreas_r2",
+      "py": 0.2692,
+      "r": 0.2692,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Pancreas_log_gdp_beta1sd",
+      "py": 0.0252,
+      "r": 0.0252,
+      "abs_diff": 4.4062e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Pancreas_r2",
+      "py": 0.2987,
+      "r": 0.2987,
+      "abs_diff": 1.6653e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Pancreas_obesity_beta1sd",
+      "py": 0.1022,
+      "r": 0.1022,
+      "abs_diff": 1.249e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Pancreas_smoking_beta1sd",
+      "py": 0.1656,
+      "r": 0.1656,
+      "abs_diff": 2.7756e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Corpus_uteri_obesity_beta1sd",
+      "py": -0.9332,
+      "r": -0.9332,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Corpus_uteri_obesity_se1sd",
+      "py": 0.6702,
+      "r": 0.6702,
+      "abs_diff": 9.992e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Corpus_uteri_smoking_beta1sd",
+      "py": 0.0807,
+      "r": 0.0807,
+      "abs_diff": 2.0123e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Corpus_uteri_r2",
+      "py": 0.1763,
+      "r": 0.1763,
+      "abs_diff": 1.9429e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Corpus_uteri_log_gdp_beta1sd",
+      "py": 1.3842,
+      "r": 1.3842,
+      "abs_diff": 1.5543e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Corpus_uteri_r2",
+      "py": 0.2898,
+      "r": 0.2898,
+      "abs_diff": 3.3307e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Corpus_uteri_obesity_beta1sd",
+      "py": 0.015,
+      "r": 0.015,
+      "abs_diff": 1.7347e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Corpus_uteri_smoking_beta1sd",
+      "py": 0.1816,
+      "r": 0.1816,
+      "abs_diff": 3.0531e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Kidney_obesity_beta1sd",
+      "py": -0.6775,
+      "r": -0.6775,
+      "abs_diff": 8.8818e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Kidney_obesity_se1sd",
+      "py": 0.2817,
+      "r": 0.2817,
+      "abs_diff": 4.4409e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Kidney_smoking_beta1sd",
+      "py": -0.7504,
+      "r": -0.7504,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Kidney_r2",
+      "py": 0.3938,
+      "r": 0.3938,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Kidney_log_gdp_beta1sd",
+      "py": 0.8315,
+      "r": 0.8315,
+      "abs_diff": 3.3307e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Kidney_r2",
+      "py": 0.3784,
+      "r": 0.3784,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Kidney_obesity_beta1sd",
+      "py": 0.1518,
+      "r": 0.1518,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Kidney_smoking_beta1sd",
+      "py": 0.1154,
+      "r": 0.1154,
+      "abs_diff": 2.2204e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Lung_obesity_beta1sd",
+      "py": -0.4102,
+      "r": -0.4102,
+      "abs_diff": 8.3267e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Lung_obesity_se1sd",
+      "py": 0.2738,
+      "r": 0.2738,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Lung_smoking_beta1sd",
+      "py": -0.4118,
+      "r": -0.4118,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Lung_r2",
+      "py": 0.2967,
+      "r": 0.2967,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Lung_log_gdp_beta1sd",
+      "py": 0.1653,
+      "r": 0.1653,
+      "abs_diff": 7.7716e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Lung_r2",
+      "py": 0.3862,
+      "r": 0.3862,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Lung_obesity_beta1sd",
+      "py": 0.0156,
+      "r": 0.0156,
+      "abs_diff": 5.8981e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Lung_smoking_beta1sd",
+      "py": 0.1941,
+      "r": 0.1941,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Brain_CNS_obesity_beta1sd",
+      "py": -0.3766,
+      "r": -0.3766,
+      "abs_diff": 2.7756e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Brain_CNS_obesity_se1sd",
+      "py": 0.3529,
+      "r": 0.3529,
+      "abs_diff": 2.2204e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Brain_CNS_smoking_beta1sd",
+      "py": 0.2017,
+      "r": 0.2017,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_HC3",
+      "metric": "Mort_Brain_CNS_r2",
+      "py": 0.1241,
+      "r": 0.1241,
+      "abs_diff": 2.7756e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Brain_CNS_log_gdp_beta1sd",
+      "py": 0.4384,
+      "r": 0.4384,
+      "abs_diff": 3.8858e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Delta_HC3",
+      "metric": "Mort_Brain_CNS_r2",
+      "py": 0.2347,
+      "r": 0.2347,
+      "abs_diff": 1.1102e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Brain_CNS_obesity_beta1sd",
+      "py": 0.1669,
+      "r": 0.1669,
+      "abs_diff": 2.7756e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M4_Eco_Level_HC3",
+      "metric": "Mort_Brain_CNS_smoking_beta1sd",
+      "py": 0.1532,
+      "r": 0.1532,
+      "abs_diff": 5.5511e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1C_CodingSens",
+      "metric": "Uterus_C54_C55_early_eapc",
+      "py": -2.0713,
+      "r": -2.0713,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1C_CodingSens",
+      "metric": "Uterus_C54_C55_delta_rr",
+      "py": -1.5117,
+      "r": -1.5117,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1C_CodingSens",
+      "metric": "Colorectum_C18_C20_early_eapc",
+      "py": 0.2264,
+      "r": 0.2264,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M1C_CodingSens",
+      "metric": "Colorectum_C18_C20_delta_rr",
+      "py": 0.5686,
+      "r": 0.5686,
+      "abs_diff": 0,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M5_COVID_PoissonGLM",
+      "metric": "sentinel5_early_20_49_oe",
+      "py": 0.996,
+      "r": 0.996,
+      "abs_diff": 2.3082e-13,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "module": "M5_COVID_PoissonGLM",
+      "metric": "sentinel5_late_50_79_oe",
+      "py": 0.9902,
+      "r": 0.9902,
+      "abs_diff": 4.996e-15,
+      "tol": 1e-05,
+      "pass": true
+    }
+  ]
+}
