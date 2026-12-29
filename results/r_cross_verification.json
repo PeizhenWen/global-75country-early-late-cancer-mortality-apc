@@ -1,7 +1,7 @@
 {
   "r_version": "R version 4.5.3 (2026-03-11)",
-  "n_checks": 240,
-  "n_pass": 240,
+  "n_checks": 405,
+  "n_pass": 405,
   "n_fail": 0,
   "max_abs_diff": 9.667e-07,
   "checks": [
@@ -969,6 +969,177 @@
       "pass": true
     },
     {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Colorectum_age2_drift_pct",
+      "py": 2.6283,
+      "r": 2.6283,
+      "abs_diff": 4.7162e-10,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Colorectum_age2_se",
+      "py": 0.0015,
+      "r": 0.0015,
+      "abs_diff": 7.9845e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Colorectum_age3_drift_pct",
+      "py": 1.643,
+      "r": 1.643,
+      "abs_diff": 1.6369e-10,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Colorectum_age3_se",
+      "py": 0.0011,
+      "r": 0.0011,
+      "abs_diff": 4.9639e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Colorectum_age4_drift_pct",
+      "py": 0.875,
+      "r": 0.875,
+      "abs_diff": 3.6193e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Colorectum_age4_se",
+      "py": 0.0009,
+      "r": 0.0009,
+      "abs_diff": 3.2157e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Colorectum_age6_drift_pct",
+      "py": 0.185,
+      "r": 0.185,
+      "abs_diff": 2.1538e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Colorectum_age6_se",
+      "py": 0.0005,
+      "r": 0.0005,
+      "abs_diff": 1.41e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Colorectum_net_drift",
+      "py": -0.3915,
+      "r": -0.3915,
+      "abs_diff": 4.6629e-13,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Colorectum_wald_chi2",
+      "py": 1869.7571,
+      "r": 1869.7571,
+      "abs_diff": 1.9668e-10,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Colorectum_crr_1980vs1950",
+      "py": 1.1316,
+      "r": 1.1316,
+      "abs_diff": 3.4417e-14,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Colorectum_age2_drift_pct",
+      "py": 0.9064,
+      "r": 0.9064,
+      "abs_diff": 4.885e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Colorectum_age2_se",
+      "py": 0.0012,
+      "r": 0.0012,
+      "abs_diff": 3.4911e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Colorectum_age3_drift_pct",
+      "py": 1.058,
+      "r": 1.058,
+      "abs_diff": 3.9968e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Colorectum_age3_se",
+      "py": 0.0008,
+      "r": 0.0008,
+      "abs_diff": 2.5045e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Colorectum_age4_drift_pct",
+      "py": 0.6328,
+      "r": 0.6328,
+      "abs_diff": 3.5527e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Colorectum_age4_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 1.713e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Colorectum_age6_drift_pct",
+      "py": -0.6441,
+      "r": -0.6441,
+      "abs_diff": 3.8858e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Colorectum_age6_se",
+      "py": 0.0004,
+      "r": 0.0004,
+      "abs_diff": 1.1276e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
       "module": "M2_Holford_APC",
       "metric": "mort45_Colorectum_net_drift",
       "py": -0.6896,
@@ -993,6 +1164,78 @@
       "r": 1.2136,
       "abs_diff": 1.6126e-11,
       "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Colorectum_age2_drift_pct",
+      "py": 0.1132,
+      "r": 0.1132,
+      "abs_diff": 5.0182e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Colorectum_age2_se",
+      "py": 0.0009,
+      "r": 0.0009,
+      "abs_diff": 1.3104e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Colorectum_age3_drift_pct",
+      "py": -0.0631,
+      "r": -0.0631,
+      "abs_diff": 1.7597e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Colorectum_age3_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 7.6434e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Colorectum_age4_drift_pct",
+      "py": -0.3993,
+      "r": -0.3993,
+      "abs_diff": 5.973e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Colorectum_age4_se",
+      "py": 0.0005,
+      "r": 0.0005,
+      "abs_diff": 4.7253e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Colorectum_age6_drift_pct",
+      "py": -0.9845,
+      "r": -0.9845,
+      "abs_diff": 4.1078e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Colorectum_age6_se",
+      "py": 0.0003,
+      "r": 0.0003,
+      "abs_diff": 2.3561e-15,
+      "tol": 0.0001,
       "pass": true
     },
     {
@@ -1023,6 +1266,78 @@
       "pass": true
     },
     {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Pancreas_age2_drift_pct",
+      "py": 0.9313,
+      "r": 0.9313,
+      "abs_diff": 1.5099e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Pancreas_age2_se",
+      "py": 0.0015,
+      "r": 0.0015,
+      "abs_diff": 1.1987e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Pancreas_age3_drift_pct",
+      "py": 0.2532,
+      "r": 0.2532,
+      "abs_diff": 1.4877e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Pancreas_age3_se",
+      "py": 0.0011,
+      "r": 0.0011,
+      "abs_diff": 2.9049e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Pancreas_age4_drift_pct",
+      "py": 0.0064,
+      "r": 0.0064,
+      "abs_diff": 1.4655e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Pancreas_age4_se",
+      "py": 0.0007,
+      "r": 0.0007,
+      "abs_diff": 6.7186e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Pancreas_age6_drift_pct",
+      "py": -0.0267,
+      "r": -0.0267,
+      "abs_diff": 1.4766e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Pancreas_age6_se",
+      "py": 0.0004,
+      "r": 0.0004,
+      "abs_diff": 2.9519e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
       "module": "M2_Holford_APC",
       "metric": "mort45_Pancreas_net_drift",
       "py": -0.4604,
@@ -1047,6 +1362,78 @@
       "r": 0.8549,
       "abs_diff": 6.6891e-13,
       "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Pancreas_age2_drift_pct",
+      "py": -1.152,
+      "r": -1.152,
+      "abs_diff": 1.0214e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Pancreas_age2_se",
+      "py": 0.001,
+      "r": 0.001,
+      "abs_diff": 5.0079e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Pancreas_age3_drift_pct",
+      "py": -1.0147,
+      "r": -1.0147,
+      "abs_diff": 6.6613e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Pancreas_age3_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 2.5208e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Pancreas_age4_drift_pct",
+      "py": -0.8043,
+      "r": -0.8043,
+      "abs_diff": 8.5487e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Pancreas_age4_se",
+      "py": 0.0003,
+      "r": 0.0003,
+      "abs_diff": 1.094e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Pancreas_age6_drift_pct",
+      "py": -0.2894,
+      "r": -0.2894,
+      "abs_diff": 8.8818e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Pancreas_age6_se",
+      "py": 0.0002,
+      "r": 0.0002,
+      "abs_diff": 3.7947e-17,
+      "tol": 0.0001,
       "pass": true
     },
     {
@@ -1077,6 +1464,177 @@
       "pass": true
     },
     {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Corpus_uteri_age2_drift_pct",
+      "py": 1.5987,
+      "r": 1.5987,
+      "abs_diff": 6.8856e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Corpus_uteri_age2_se",
+      "py": 0.0019,
+      "r": 0.0019,
+      "abs_diff": 2.3293e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Corpus_uteri_age3_drift_pct",
+      "py": 1.0454,
+      "r": 1.0454,
+      "abs_diff": 2.5491e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Corpus_uteri_age3_se",
+      "py": 0.0013,
+      "r": 0.0013,
+      "abs_diff": 5.0615e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Corpus_uteri_age4_drift_pct",
+      "py": 0.7159,
+      "r": 0.7159,
+      "abs_diff": 1.0636e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Corpus_uteri_age4_se",
+      "py": 0.001,
+      "r": 0.001,
+      "abs_diff": 1.232e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Corpus_uteri_age6_drift_pct",
+      "py": 0.7204,
+      "r": 0.7204,
+      "abs_diff": 6.728e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Corpus_uteri_age6_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 2.8668e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Corpus_uteri_net_drift",
+      "py": 2.1609,
+      "r": 2.1609,
+      "abs_diff": 5.107e-13,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Corpus_uteri_wald_chi2",
+      "py": 117.6402,
+      "r": 117.6402,
+      "abs_diff": 1.5092e-07,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Corpus_uteri_crr_1980vs1950",
+      "py": 0.9228,
+      "r": 0.9228,
+      "abs_diff": 6.4393e-14,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Corpus_uteri_age2_drift_pct",
+      "py": 2.6048,
+      "r": 2.6048,
+      "abs_diff": 4.885e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Corpus_uteri_age2_se",
+      "py": 0.0026,
+      "r": 0.0026,
+      "abs_diff": 1.2193e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Corpus_uteri_age3_drift_pct",
+      "py": 2.5588,
+      "r": 2.5588,
+      "abs_diff": 3.5527e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Corpus_uteri_age3_se",
+      "py": 0.0017,
+      "r": 0.0017,
+      "abs_diff": 1.5586e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Corpus_uteri_age4_drift_pct",
+      "py": 2.2892,
+      "r": 2.2892,
+      "abs_diff": 2.6645e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Corpus_uteri_age4_se",
+      "py": 0.0012,
+      "r": 0.0012,
+      "abs_diff": 3.1892e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Corpus_uteri_age6_drift_pct",
+      "py": 1.6635,
+      "r": 1.6635,
+      "abs_diff": 2.8866e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Corpus_uteri_age6_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 4.4706e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
       "module": "M2_Holford_APC",
       "metric": "mort45_Corpus_uteri_net_drift",
       "py": -3.9047,
@@ -1101,6 +1659,78 @@
       "r": 0.6591,
       "abs_diff": 3.6637e-15,
       "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Corpus_uteri_age2_drift_pct",
+      "py": -5.253,
+      "r": -5.253,
+      "abs_diff": 8.1002e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Corpus_uteri_age2_se",
+      "py": 0.0044,
+      "r": 0.0044,
+      "abs_diff": 3.2179e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Corpus_uteri_age3_drift_pct",
+      "py": -5.0072,
+      "r": -5.0072,
+      "abs_diff": 8.3311e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Corpus_uteri_age3_se",
+      "py": 0.0029,
+      "r": 0.0029,
+      "abs_diff": 4.4929e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Corpus_uteri_age4_drift_pct",
+      "py": -4.6883,
+      "r": -4.6883,
+      "abs_diff": 8.3222e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Corpus_uteri_age4_se",
+      "py": 0.002,
+      "r": 0.002,
+      "abs_diff": 2.7842e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Corpus_uteri_age6_drift_pct",
+      "py": -3.7333,
+      "r": -3.7333,
+      "abs_diff": 8.4377e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Corpus_uteri_age6_se",
+      "py": 0.0011,
+      "r": 0.0011,
+      "abs_diff": 5.9848e-17,
+      "tol": 0.0001,
       "pass": true
     },
     {
@@ -1131,6 +1761,78 @@
       "pass": true
     },
     {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Thyroid_age2_drift_pct",
+      "py": 4.3109,
+      "r": 4.3109,
+      "abs_diff": 6.3638e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Thyroid_age2_se",
+      "py": 0.0007,
+      "r": 0.0007,
+      "abs_diff": 8.0851e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Thyroid_age3_drift_pct",
+      "py": 4.6549,
+      "r": 4.6549,
+      "abs_diff": 6.3816e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Thyroid_age3_se",
+      "py": 0.0007,
+      "r": 0.0007,
+      "abs_diff": 6.1607e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Thyroid_age4_drift_pct",
+      "py": 4.8237,
+      "r": 4.8237,
+      "abs_diff": 6.0285e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Thyroid_age4_se",
+      "py": 0.0007,
+      "r": 0.0007,
+      "abs_diff": 4.8494e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Thyroid_age6_drift_pct",
+      "py": 4.8232,
+      "r": 4.8232,
+      "abs_diff": 5.5844e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Thyroid_age6_se",
+      "py": 0.0007,
+      "r": 0.0007,
+      "abs_diff": 3.987e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
       "module": "M2_Holford_APC",
       "metric": "inc40_Kidney_net_drift",
       "py": 2.4338,
@@ -1155,6 +1857,78 @@
       "r": 1.1287,
       "abs_diff": 3.7748e-15,
       "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Kidney_age2_drift_pct",
+      "py": 3.0771,
+      "r": 3.0771,
+      "abs_diff": 1.7319e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Kidney_age2_se",
+      "py": 0.0008,
+      "r": 0.0008,
+      "abs_diff": 6.9242e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Kidney_age3_drift_pct",
+      "py": 2.7218,
+      "r": 2.7218,
+      "abs_diff": 1.7319e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Kidney_age3_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 1.7192e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Kidney_age4_drift_pct",
+      "py": 2.3992,
+      "r": 2.3992,
+      "abs_diff": 1.7319e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Kidney_age4_se",
+      "py": 0.0004,
+      "r": 0.0004,
+      "abs_diff": 4.4979e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Kidney_age6_drift_pct",
+      "py": 1.9201,
+      "r": 1.9201,
+      "abs_diff": 1.7542e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Kidney_age6_se",
+      "py": 0.0003,
+      "r": 0.0003,
+      "abs_diff": 2.8623e-16,
+      "tol": 0.0001,
       "pass": true
     },
     {
@@ -1185,6 +1959,276 @@
       "pass": true
     },
     {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Breast_age2_drift_pct",
+      "py": 0.7972,
+      "r": 0.7972,
+      "abs_diff": 1.4233e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Breast_age2_se",
+      "py": 0.0017,
+      "r": 0.0017,
+      "abs_diff": 1.1933e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Breast_age3_drift_pct",
+      "py": 0.5889,
+      "r": 0.5889,
+      "abs_diff": 1.0458e-11,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Breast_age3_se",
+      "py": 0.0011,
+      "r": 0.0011,
+      "abs_diff": 1.1185e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Breast_age4_drift_pct",
+      "py": 0.6663,
+      "r": 0.6663,
+      "abs_diff": 9.4591e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Breast_age4_se",
+      "py": 0.0009,
+      "r": 0.0009,
+      "abs_diff": 9.4803e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Breast_age6_drift_pct",
+      "py": 0.9994,
+      "r": 0.9994,
+      "abs_diff": 7.7272e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Breast_age6_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 7.6794e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Breast_net_drift",
+      "py": -0.6746,
+      "r": -0.6746,
+      "abs_diff": 1.2212e-13,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Breast_wald_chi2",
+      "py": 486.5962,
+      "r": 486.5962,
+      "abs_diff": 1.08e-11,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Breast_crr_1980vs1950",
+      "py": 0.8894,
+      "r": 0.8894,
+      "abs_diff": 2.3093e-14,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Breast_age2_drift_pct",
+      "py": 0.136,
+      "r": 0.136,
+      "abs_diff": 1.3323e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Breast_age2_se",
+      "py": 0.0012,
+      "r": 0.0012,
+      "abs_diff": 7.3075e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Breast_age3_drift_pct",
+      "py": -0.4119,
+      "r": -0.4119,
+      "abs_diff": 4.4409e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Breast_age3_se",
+      "py": 0.0008,
+      "r": 0.0008,
+      "abs_diff": 3.6538e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Breast_age4_drift_pct",
+      "py": -0.8189,
+      "r": -0.8189,
+      "abs_diff": 4.4409e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Breast_age4_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 2.3094e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Breast_age6_drift_pct",
+      "py": -1.3691,
+      "r": -1.3691,
+      "abs_diff": 4.4409e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Breast_age6_se",
+      "py": 0.0004,
+      "r": 0.0004,
+      "abs_diff": 1.7185e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Hodgkin_net_drift",
+      "py": 0.1833,
+      "r": 0.1833,
+      "abs_diff": 2.2204e-14,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Hodgkin_wald_chi2",
+      "py": 30.4528,
+      "r": 30.4528,
+      "abs_diff": 5.9579e-12,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Hodgkin_crr_1980vs1950",
+      "py": 1.063,
+      "r": 1.063,
+      "abs_diff": 1.7764e-15,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Hodgkin_age2_drift_pct",
+      "py": 0.4086,
+      "r": 0.4086,
+      "abs_diff": 4.4409e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Hodgkin_age2_se",
+      "py": 0.0009,
+      "r": 0.0009,
+      "abs_diff": 1.3553e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Hodgkin_age3_drift_pct",
+      "py": 0.4783,
+      "r": 0.4783,
+      "abs_diff": 2.2204e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Hodgkin_age3_se",
+      "py": 0.0009,
+      "r": 0.0009,
+      "abs_diff": 1.4528e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Hodgkin_age4_drift_pct",
+      "py": 0.4284,
+      "r": 0.4284,
+      "abs_diff": 2.2204e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Hodgkin_age4_se",
+      "py": 0.0009,
+      "r": 0.0009,
+      "abs_diff": 1.6046e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Hodgkin_age6_drift_pct",
+      "py": 0.24,
+      "r": 0.24,
+      "abs_diff": 2.2204e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Hodgkin_age6_se",
+      "py": 0.001,
+      "r": 0.001,
+      "abs_diff": 2.2551e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
       "module": "M2_Holford_APC",
       "metric": "inc40_Lung_net_drift",
       "py": -1.058,
@@ -1212,6 +2256,177 @@
       "pass": true
     },
     {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Lung_age2_drift_pct",
+      "py": -1.8147,
+      "r": -1.8147,
+      "abs_diff": 5.107e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Lung_age2_se",
+      "py": 0.0026,
+      "r": 0.0026,
+      "abs_diff": 1.6914e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Lung_age3_drift_pct",
+      "py": -2.4385,
+      "r": -2.4385,
+      "abs_diff": 4.885e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Lung_age3_se",
+      "py": 0.0018,
+      "r": 0.0018,
+      "abs_diff": 9.9747e-18,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Lung_age4_drift_pct",
+      "py": -2.5697,
+      "r": -2.5697,
+      "abs_diff": 4.774e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Lung_age4_se",
+      "py": 0.0011,
+      "r": 0.0011,
+      "abs_diff": 3.1442e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Lung_age6_drift_pct",
+      "py": -2.0068,
+      "r": -2.0068,
+      "abs_diff": 4.774e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Lung_age6_se",
+      "py": 0.0005,
+      "r": 0.0005,
+      "abs_diff": 1.339e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Lung_net_drift",
+      "py": -2.9368,
+      "r": -2.9368,
+      "abs_diff": 1.8874e-13,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Lung_wald_chi2",
+      "py": 2816.6317,
+      "r": 2816.6317,
+      "abs_diff": 3.8972e-10,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "mort25_Lung_crr_1980vs1950",
+      "py": 0.735,
+      "r": 0.735,
+      "abs_diff": 1.0991e-13,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Lung_age2_drift_pct",
+      "py": -3.1217,
+      "r": -3.1217,
+      "abs_diff": 2.9976e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Lung_age2_se",
+      "py": 0.0031,
+      "r": 0.0031,
+      "abs_diff": 5.0003e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Lung_age3_drift_pct",
+      "py": -3.9303,
+      "r": -3.9303,
+      "abs_diff": 2.3315e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Lung_age3_se",
+      "py": 0.002,
+      "r": 0.002,
+      "abs_diff": 1.7391e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Lung_age4_drift_pct",
+      "py": -4.7307,
+      "r": -4.7307,
+      "abs_diff": 3.4373e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Lung_age4_se",
+      "py": 0.0013,
+      "r": 0.0013,
+      "abs_diff": 1.0452e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Lung_age6_drift_pct",
+      "py": -4.0926,
+      "r": -4.0926,
+      "abs_diff": 3.3218e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort25_Lung_age6_se",
+      "py": 0.0005,
+      "r": 0.0005,
+      "abs_diff": 3.155e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
       "module": "M2_Holford_APC",
       "metric": "mort45_Lung_net_drift",
       "py": -1.8506,
@@ -1236,6 +2451,276 @@
       "r": 0.6548,
       "abs_diff": 4.7407e-14,
       "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Lung_age2_drift_pct",
+      "py": -2.9184,
+      "r": -2.9184,
+      "abs_diff": 6.6613e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Lung_age2_se",
+      "py": 0.0026,
+      "r": 0.0026,
+      "abs_diff": 4.8789e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Lung_age3_drift_pct",
+      "py": -3.1271,
+      "r": -3.1271,
+      "abs_diff": 7.7716e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Lung_age3_se",
+      "py": 0.0016,
+      "r": 0.0016,
+      "abs_diff": 2.5674e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Lung_age4_drift_pct",
+      "py": -3.0798,
+      "r": -3.0798,
+      "abs_diff": 7.7716e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Lung_age4_se",
+      "py": 0.0011,
+      "r": 0.0011,
+      "abs_diff": 1.3856e-16,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Lung_age6_drift_pct",
+      "py": -2.3816,
+      "r": -2.3816,
+      "abs_diff": 7.7716e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "mort45_Lung_age6_se",
+      "py": 0.0005,
+      "r": 0.0005,
+      "abs_diff": 5.2909e-17,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Larynx_net_drift",
+      "py": -1.1927,
+      "r": -1.1927,
+      "abs_diff": 1.6653e-13,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Larynx_wald_chi2",
+      "py": 824.7056,
+      "r": 824.7056,
+      "abs_diff": 1.4948e-07,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Larynx_crr_1980vs1950",
+      "py": 0.697,
+      "r": 0.697,
+      "abs_diff": 2.2204e-16,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Larynx_age2_drift_pct",
+      "py": -1.8332,
+      "r": -1.8332,
+      "abs_diff": 1.7764e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Larynx_age2_se",
+      "py": 0.0024,
+      "r": 0.0024,
+      "abs_diff": 3.8125e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Larynx_age3_drift_pct",
+      "py": -2.5509,
+      "r": -2.5509,
+      "abs_diff": 1.6653e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Larynx_age3_se",
+      "py": 0.0016,
+      "r": 0.0016,
+      "abs_diff": 9.8032e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Larynx_age4_drift_pct",
+      "py": -2.5639,
+      "r": -2.5639,
+      "abs_diff": 1.6653e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Larynx_age4_se",
+      "py": 0.001,
+      "r": 0.001,
+      "abs_diff": 2.0682e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Larynx_age6_drift_pct",
+      "py": -2.1142,
+      "r": -2.1142,
+      "abs_diff": 1.5543e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Larynx_age6_se",
+      "py": 0.0005,
+      "r": 0.0005,
+      "abs_diff": 7.9552e-15,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Oral_pharynx_net_drift",
+      "py": 0.6069,
+      "r": 0.6069,
+      "abs_diff": 1.6209e-12,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Oral_pharynx_wald_chi2",
+      "py": 247.5627,
+      "r": 247.5627,
+      "abs_diff": 2.8773e-09,
+      "tol": 0.01,
+      "pass": true
+    },
+    {
+      "module": "M2_Holford_APC",
+      "metric": "inc40_Oral_pharynx_crr_1980vs1950",
+      "py": 0.997,
+      "r": 0.997,
+      "abs_diff": 5.107e-15,
+      "tol": 0.001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Oral_pharynx_age2_drift_pct",
+      "py": 0.5463,
+      "r": 0.5463,
+      "abs_diff": 1.5987e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Oral_pharynx_age2_se",
+      "py": 0.001,
+      "r": 0.001,
+      "abs_diff": 1.0468e-13,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Oral_pharynx_age3_drift_pct",
+      "py": 0.5601,
+      "r": 0.5601,
+      "abs_diff": 1.5987e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Oral_pharynx_age3_se",
+      "py": 0.0008,
+      "r": 0.0008,
+      "abs_diff": 3.9768e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Oral_pharynx_age4_drift_pct",
+      "py": 0.718,
+      "r": 0.718,
+      "abs_diff": 1.6209e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Oral_pharynx_age4_se",
+      "py": 0.0006,
+      "r": 0.0006,
+      "abs_diff": 1.2676e-14,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Oral_pharynx_age6_drift_pct",
+      "py": 1.0159,
+      "r": 1.0159,
+      "abs_diff": 1.6209e-12,
+      "tol": 0.0001,
+      "pass": true
+    },
+    {
+      "module": "M2_Rosenberg_LocalDrift",
+      "metric": "inc40_Oral_pharynx_age6_se",
+      "py": 0.0004,
+      "r": 0.0004,
+      "abs_diff": 6.9931e-16,
+      "tol": 0.0001,
       "pass": true
     },
     {

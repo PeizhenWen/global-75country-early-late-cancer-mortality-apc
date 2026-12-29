@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Final Publication-Grade Pure Vector Figure Generator for Article 70.
+Final Publication-Grade Pure Vector Figure Generator for Early-Onset vs Late-Onset Cancer Mortality and Incidence Study.
 Generates 5 Main + 2 Supplementary pure native vector PDFs (exact 170.00 mm width, 0 raster images, min_Tf >= 6.00 pt)
 + 300-DPI PNG previews, visually polished for zero overlaps, zero clipping, and zero raw underscores/ASCII operators.
 """
@@ -40,7 +40,7 @@ def _apply_publication_mpl_style():
     _orig_ax_grid = Axes.grid
     _orig_axis_grid = Axis.grid
     Axes.grid = lambda self, visible=None, which="major", axis="both", **kw: _orig_ax_grid(self, visible=False, which="both", axis="both")
-    Axis.grid = lambda self, visible=None, which="major", **kw: _orig_axis_grid(self, visible=False, which="both")
+    Axis.grid = lambda self, visible=None, which="major", axis="both", **kw: _orig_axis_grid(self, visible=False, which="both", axis="both")
 _apply_publication_mpl_style()
 
 import matplotlib.patches as mpatches
@@ -67,12 +67,12 @@ plt.rcParams.update({
 })
 
 CODE_DIR = Path(__file__).resolve().parent
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = CODE_DIR.parent
 RES_DIR = BASE_DIR / "results"
 RIN_DIR = RES_DIR / "r_verify_inputs"
 FIG_DIR = BASE_DIR / "figures" / "pdfs"
 PREV_DIR = BASE_DIR / "figures" / "pngs"
-SUB_FIG_DIR = BASE_DIR / "figures" / "pdfs"
+SUB_FIG_DIR = BASE_DIR / "figures" / "main_pdfs"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 PREV_DIR.mkdir(parents=True, exist_ok=True)
 SUB_FIG_DIR.mkdir(parents=True, exist_ok=True)
@@ -142,37 +142,39 @@ def make_figure1(master: dict, cs_df: pd.DataFrame):
 
     # Panel A
     ax = fig.add_subplot(gs[0, 0])
-    y_pos = np.arange(len(sites) + 1)
+    y_pos = np.arange(len(sites) + 2)
+    a24c = comp["all_24_sites"]
     nb = comp["non_breast_23_sites"]
     ax.axvline(0, color="#666666", lw=0.75, ls="--", zorder=1)
-    ax.axhline(0.55, color="#BDBDBD", lw=0.7, ls=":", zorder=1)
+    ax.axhline(1.55, color="#BDBDBD", lw=0.7, ls=":", zorder=1)
 
-    ax.plot([nb["early_eapc"], nb["late_eapc"]], [0, 0], color="#888888", lw=1.2, zorder=2)
-    ax.errorbar(nb["early_eapc"], 0, xerr=[[nb["early_eapc"] - nb["early_lo"]], [nb["early_hi"] - nb["early_eapc"]]],
-                fmt="D", color=PAL["early"], ms=4.3, lw=1.0, capsize=1.8, zorder=4)
-    ax.errorbar(nb["late_eapc"], 0, xerr=[[nb["late_eapc"] - nb["late_lo"]], [nb["late_hi"] - nb["late_eapc"]]],
-                fmt="s", color=PAL["late"], ms=4.0, lw=1.0, capsize=1.8, zorder=3)
+    for y_c, cdict in [(0, a24c), (1, nb)]:
+        ax.plot([cdict["early_eapc"], cdict["late_eapc"]], [y_c, y_c], color="#888888", lw=1.2, zorder=2)
+        ax.errorbar(cdict["early_eapc"], y_c, xerr=[[cdict["early_eapc"] - cdict["early_lo"]], [cdict["early_hi"] - cdict["early_eapc"]]],
+                    fmt="D", color=PAL["early"], ms=4.1, lw=1.0, capsize=1.8, zorder=4)
+        ax.errorbar(cdict["late_eapc"], y_c, xerr=[[cdict["late_eapc"] - cdict["late_lo"]], [cdict["late_hi"] - cdict["late_eapc"]]],
+                    fmt="s", color=PAL["late"], ms=3.8, lw=1.0, capsize=1.8, zorder=3)
 
-    ylabels = ["23 Non-Breast (all)"]
+    ylabels = ["All 24 Combined", "23 Non-Breast"]
     for idx, r in sites.iterrows():
-        y = idx + 1
+        y = idx + 2
         ylabels.append(slbl(r["label"]))
         c_line = "#D55E00" if r["delta_rr_pct"] > 0 and r["delta_q"] < 0.05 else "#B0BEC5"
         ax.plot([r["early_eapc"], r["late_eapc"]], [y, y], color=c_line, lw=1.25, zorder=2)
         ax.errorbar(r["early_eapc"], y, xerr=[[r["early_eapc"] - r["early_lo"]], [r["early_hi"] - r["early_eapc"]]],
-                    fmt="o", color=PAL["early"], ms=3.7, lw=0.85, capsize=1.4, zorder=4)
+                    fmt="o", color=PAL["early"], ms=3.6, lw=0.85, capsize=1.4, zorder=4)
         ax.errorbar(r["late_eapc"], y, xerr=[[r["late_eapc"] - r["late_lo"]], [r["late_hi"] - r["late_eapc"]]],
-                    fmt="s", color=PAL["late"], ms=3.4, lw=0.85, capsize=1.4, zorder=3)
+                    fmt="s", color=PAL["late"], ms=3.3, lw=0.85, capsize=1.4, zorder=3)
         if r["delta_rr_pct"] > 0 and r["delta_q"] < 0.05:
             ax.text(max(r["early_hi"], r["late_hi"]) + 0.14, y, f"\u0394{fmt_signed(r['delta_rr_pct'])}*",
                     va="center", ha="left", fontsize=6.4, fontweight="bold", color="#B91C1C")
 
     ax.set_yticks(y_pos)
-    ax.set_yticklabels(ylabels, fontsize=6.4)
-    ax.set_ylim(-0.7, len(sites) + 0.8)
+    ax.set_yticklabels(ylabels, fontsize=6.2)
+    ax.set_ylim(-0.75, len(sites) + 1.8)
     ax.set_xlim(-7.0, 3.1)
     ax.set_xlabel("Pooled Mortality EAPC (%/yr, 95% CI)")
-    ax.set_title("A. 75-Country Mortality Trends (1994\u20132024)", loc="left", pad=6)
+    ax.set_title("A. 75-Population Mortality Trends (1994\u20132024)", loc="left", pad=6)
     h_e = plt.Line2D([0], [0], marker="o", color="w", markerfacecolor=PAL["early"], ms=4.8, label="Early (20\u201349 y)")
     h_l = plt.Line2D([0], [0], marker="s", color="w", markerfacecolor=PAL["late"], ms=4.5, label="Late (50\u201379 y)")
     # Placed cleanly in middle-left whitespace (x=-7.0..-3.6, y=13..20 — completely empty!)
@@ -210,6 +212,17 @@ def make_figure1(master: dict, cs_df: pd.DataFrame):
                          arrowprops=dict(arrowstyle="-", color="#777777", lw=0.55),
                          bbox=dict(boxstyle="round,pad=0.10", fc="white", ec="none", alpha=0.88), zorder=5)
 
+    # Off-scale indicators for Guyana (late +1.32, early +5.80) and Morocco (late +5.87, early +4.36)
+    # With legend in upper-left, the top-right margin around x=1.32 and (4.6, 4.36) is completely unobstructed!
+    ax2.annotate("GUY\n(+1.3, +5.8)", xy=(1.32, 4.58), xytext=(0.45, 3.72),
+                 fontsize=5.6, fontweight="bold", color="#0072B2", ha="center",
+                 arrowprops=dict(arrowstyle="->", color="#0072B2", lw=0.75),
+                 bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="#93C5FD", alpha=0.96), zorder=6)
+    ax2.annotate("MAR\n(+5.9, +4.4)", xy=(4.58, 4.36), xytext=(3.10, 4.02),
+                 fontsize=5.6, fontweight="bold", color="#B45309", ha="center",
+                 arrowprops=dict(arrowstyle="->", color="#D55E00", lw=0.75),
+                 bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="#FDBA74", alpha=0.96), zorder=6)
+
     ax2.text(
         0.97, 0.03,
         "HIC (n=45): Early \u22120.34% vs Late \u22121.42%\n"
@@ -219,19 +232,19 @@ def make_figure1(master: dict, cs_df: pd.DataFrame):
         transform=ax2.transAxes, ha="right", va="bottom", fontsize=6.2,
         bbox=dict(boxstyle="round,pad=0.30", fc="white", ec="#BBBBBB", alpha=1.0), zorder=6,
     )
-    ax2.text(-4.0, 4.35, "Early > Late\n(64% of nations)",
-             fontsize=6.3, style="italic", color="#9A3412", va="top",
-             bbox=dict(boxstyle="round,pad=0.18", fc="#FFF5EB", ec="none", alpha=0.95), zorder=5)
+    ax2.text(-4.0, 3.48, "Early > Late\n(64% of populations)",
+             fontsize=6.1, style="italic", color="#9A3412", va="top",
+             bbox=dict(boxstyle="round,pad=0.16", fc="#FFF5EB", ec="none", alpha=0.95), zorder=5)
 
     ax2.set_xlim(-4.2, 4.6)
     ax2.set_ylim(-3.6, 4.6)
     ax2.set_xlabel("Late-Onset (50\u201379 y) CRC EAPC (%/yr)")
     ax2.set_ylabel("Early-Onset (20\u201349 y) CRC EAPC (%/yr)")
     ax2.set_title("B. Colorectal Divergence (n = 75)", loc="left", pad=6)
-    ax2.legend(loc="upper right", frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=6.3)
+    ax2.legend(loc="upper left", frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=6.0)
 
-    fig.suptitle("Global Early-Onset vs Late-Onset Cancer Mortality (75 Nations, 50.4M Deaths)",
-                 fontsize=8.6, fontweight="bold", y=0.97)
+    fig.suptitle("Early-Onset vs Late-Onset Cancer Mortality Across 75 Populations (50.4M Deaths)",
+                 fontsize=8.5, fontweight="bold", y=0.97)
     save_fig(fig, "Figure_1", sync_sub=True)
 
 
@@ -266,19 +279,19 @@ def make_figure2(master: dict):
         ax1.plot(xs, ys, color=col, ls=ls, lw=1.35, marker=mk, ms=3.6, label=lbl, zorder=3)
         ax1.fill_between(xs, lo, hi, color=col, alpha=0.12, zorder=2)
 
-    ax1.text(2.5, 6.0, "Early-onset\n(20\u201349 y)", ha="center", va="top", fontsize=6.4,
+    ax1.text(2.5, 6.95, "Early-onset\n(20\u201349 y)", ha="center", va="top", fontsize=6.4,
              fontweight="bold", color="#9A3412", bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="none", alpha=0.88))
-    ax1.text(8.5, 6.0, "Late-onset\n(50\u201379 y)", ha="center", va="top", fontsize=6.4,
+    ax1.text(8.5, 6.95, "Late-onset\n(50\u201379 y)", ha="center", va="top", fontsize=6.4,
              fontweight="bold", color="#334155", bbox=dict(boxstyle="round,pad=0.14", fc="white", ec="none", alpha=0.88))
 
     age_ticks = ["20\u201324", "25\u201329", "30\u201334", "35\u201339", "40\u201344", "45\u201349",
                  "50\u201354", "55\u201359", "60\u201364", "65\u201369", "70\u201374", "75\u201379"]
     ax1.set_xticks(range(12))
     ax1.set_xticklabels(age_ticks, rotation=45, ha="right", fontsize=6.3)
-    ax1.set_ylim(-4.6, 6.4)
+    ax1.set_ylim(-4.6, 7.2)
     ax1.set_ylabel("Age-Specific Local Drift (%/yr, 95% CI)")
     ax1.set_xlabel("Age Group at Diagnosis (Years)")
-    ax1.set_title("A. Identifiable Local Drifts (1978\u20132017)", loc="left", pad=6)
+    ax1.set_title("A. Joint QR-APC Local Drifts (1978\u20132017)", loc="left", pad=6)
     ax1.legend(loc="lower left", ncol=2, frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=6.1)
 
     # Panel B
@@ -291,7 +304,7 @@ def make_figure2(master: dict):
         ("Kidney", "Kidney (1.24)", "#56B4E9", "v", "--"),
         ("Pancreas", "Pancreas (1.19)", "#0072B2", "^", "--"),
         ("Corpus_uteri", "Corpus uteri (1.09)", "#CC79A7", "s", "-"),
-        ("Thyroid", "Thyroid (1.08, period)", "#E69F00", "D", "-"),
+        ("Thyroid", "Thyroid (1.08)", "#E69F00", "D", "-"),
         ("Melanoma", "Melanoma (0.62)", "#7E57C2", "X", ":"),
     ]:
         cc = apc40[sid]["cohort_curvature"]
@@ -303,20 +316,21 @@ def make_figure2(master: dict):
         ax2.plot(xs, ys, color=col, ls=ls, lw=1.35, marker=mk, ms=3.6, label=lbl, zorder=3)
         ax2.fill_between(xs, lo, hi, color=col, alpha=0.11, zorder=2)
 
-    ax2.text(1949.2, 2.08, "Ref cohort\n(~1948)", fontsize=6.3, color="#444444", va="top",
+    ax2.text(1949.2, 2.40, "Ref cohort\n(~1948)", fontsize=6.3, color="#444444", va="top",
              bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.92))
-    ax2.annotate("Post-1960 CRC\ncohort surge\n(Wald P = $3.0\\times 10^{-83}$)",
-                 xy=(1983, 1.68), xytext=(1954, 1.72),
-                 fontsize=6.2, fontweight="bold", color="#9A3412",
+    ax2.annotate("Post-1960 CRC cohort surge\n(~1982 CRR, 1.68 [1.49\u20131.90];\noverall curvature P < 0.001)",
+                 xy=(1982.5, 1.68), xytext=(1949.5, 1.88),
+                 fontsize=5.9, fontweight="bold", color="#9A3412",
                  arrowprops=dict(arrowstyle="->", color="#D55E00", lw=0.85),
                  bbox=dict(boxstyle="round,pad=0.20", fc="white", ec="#FDBA74", alpha=0.98), zorder=6)
 
     ax2.set_xlim(1916, 1991)
-    ax2.set_ylim(0.28, 2.18)
+    ax2.set_ylim(0.28, 2.50)
     ax2.set_xlabel("Birth Cohort Midpoint Year")
     ax2.set_ylabel("Nonlinear Cohort Curvature RR (vs ~1948)")
     ax2.set_title("B. Holford Birth-Cohort Curvature", loc="left", pad=6)
-    ax2.legend(loc="lower left", ncol=2, frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=6.0)
+    ax2.legend(loc="lower left", ncol=2, title="Site (~1982 vs ~1948 CRR)", title_fontsize=5.9,
+               frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=5.9)
 
     fig.suptitle("Identifiable 40-Year Age\u2013Period\u2013Cohort Decomposition (CI5plus, 1978\u20132017)",
                  fontsize=8.5, fontweight="bold", y=0.962)
@@ -324,11 +338,11 @@ def make_figure2(master: dict):
 
 
 def make_figure3(master: dict):
-    """Figure 3: Strict <=2017 Paired 4-Quadrant Overdiagnosis Map & IMDI Diagnostic-Share Decomposition."""
+    """Figure 3: Calendar-Aligned (<=2017) Paired 4-Quadrant Decomposition & Marginal Component Shares."""
     df = pd.DataFrame(master["module3_imdi_oecd"]["sites"])
 
-    fig = plt.figure(figsize=(W_IN, 124.0 / 25.4))
-    gs = fig.add_gridspec(1, 2, width_ratios=[1.12, 1.0], left=0.085, right=0.978, top=0.895, bottom=0.10, wspace=0.31)
+    fig = plt.figure(figsize=(W_IN, 128.0 / 25.4))
+    gs = fig.add_gridspec(1, 2, width_ratios=[1.14, 1.0], left=0.082, right=0.980, top=0.895, bottom=0.10, wspace=0.31)
 
     # Panel A
     ax1 = fig.add_subplot(gs[0, 0])
@@ -339,38 +353,43 @@ def make_figure3(master: dict):
     ax1.axhspan(0.5, 5.8, xmin=0.0, xmax=1.0, color="#FFFBF0", alpha=0.35, zorder=0)
 
     q_names = {
-        "Q1_True_Etiologic": "Q1 True Etiologic (n=2)",
+        "Q1_True_Etiologic": "Q1 Adverse Mortality-Paired (n=2)",
         "Q2_Overdiagnosis": "Q2 Incidence-Dominated (n=6)",
-        "Q3_Treatment_Offset": "Q3 Treatment-Offset (n=5)",
-        "Q4_Prevention_Decline": "Q4 Prevention Decline (n=11)",
+        "Q3_Treatment_Offset": "Q3 Mort.-Decline-Predom./Mixed (n=5)",
+        "Q4_Prevention_Decline": "Q4 Declining/Stable Incidence (n=11)",
     }
     for qk, qlbl in q_names.items():
         sub = df[df["quadrant"] == qk]
-        sz = np.clip(sub["n_countries_paired"] * 1.9, 28, 76)
+        sz = np.clip(sub["n_countries_paired"] * 1.75, 24, 66)
         ax1.scatter(sub["early_mort_eapc"], sub["early_inc_eapc"], s=sz, c=PAL[qk],
-                    alpha=0.88, edgecolors="white", linewidths=0.7, label=qlbl, zorder=4)
+                    alpha=0.88, edgecolors="white", linewidths=0.75, label=qlbl, zorder=4)
 
-    # Clean non-overlapping absolute xytext coordinates with ZERO dot/text leader-line crossings!
+    # Complete 24-site non-overlapping labels (zero missing green sites, clean Myeloma/Kidney separation)
     lbl_pos = {
         "Thyroid": (-3.6, 5.05),
         "Prostate": (-4.5, 3.85),
-        "Testis": (0.05, 2.75),
-        "Multiple myeloma": (-4.8, 2.75),
-        "Kidney & renal pelvis": (-4.7, 2.15),
-        "Melanoma of skin": (-4.9, 1.55),
-        "Corpus uteri": (0.15, 2.05),
-        "Colorectum": (0.25, 0.90),
-        "Hodgkin lymphoma": (-6.4, 1.15),
-        "Breast (female)": (-2.85, 0.05),
-        "Pancreas": (-0.25, 0.25),
-        "Non-Hodgkin lymphoma": (-6.4, 0.55),
-        "Leukaemia": (-5.7, -0.35),
-        "Brain & CNS": (0.05, -0.45),
-        "Stomach": (-4.5, -2.25),
-        "Lung & trachea": (-4.6, -3.55),
-        "Larynx": (-6.2, -5.55),
-        "Bladder": (-0.55, -1.95),
-        "Cervix uteri": (-0.20, -1.20),
+        "Testis": (0.10, 2.75),
+        "Multiple myeloma": (-4.9, 2.95),
+        "Kidney & renal pelvis": (-4.7, 2.25),
+        "Melanoma of skin": (-4.9, 1.62),
+        "Corpus uteri": (0.15, 2.08),
+        "Colorectum": (0.28, 0.92),
+        "Hodgkin lymphoma": (-6.6, 1.25),
+        "Non-Hodgkin lymphoma": (-6.6, 0.68),
+        "Leukaemia": (-6.3, 0.12),
+        "Breast (female)": (-2.95, 0.08),
+        "Pancreas": (0.18, 0.30),
+        "Brain & CNS": (0.20, -0.35),
+        "Gallbladder & biliary": (-6.3, -0.48),
+        "Lip, oral cavity & pharynx": (-6.8, -1.02),
+        "Liver & bile ducts": (-6.2, -1.52),
+        "Oesophagus": (-6.4, -2.08),
+        "Stomach": (-4.1, -2.42),
+        "Cervix uteri": (0.05, -0.95),
+        "Ovary": (0.12, -1.52),
+        "Bladder": (-0.25, -2.18),
+        "Lung & trachea": (-4.8, -3.55),
+        "Larynx": (-6.2, -5.58),
     }
     for _, r in df.iterrows():
         nm = r["label"]
@@ -378,49 +397,66 @@ def make_figure3(master: dict):
             xt, yt = lbl_pos[nm]
             x0, y0 = float(r["early_mort_eapc"]), float(r["early_inc_eapc"])
             ax1.annotate(slbl(nm), xy=(x0, y0), xytext=(xt, yt),
-                         fontsize=6.1, fontweight="bold" if r["quadrant"] in ("Q1_True_Etiologic", "Q2_Overdiagnosis") else "normal",
+                         fontsize=5.6 if r["quadrant"] == "Q4_Prevention_Decline" else 5.9,
+                         fontweight="bold" if r["quadrant"] in ("Q1_True_Etiologic", "Q2_Overdiagnosis") else "normal",
                          color="#1F2937",
-                         arrowprops=dict(arrowstyle="-", color="#9CA3AF", lw=0.45),
-                         bbox=dict(boxstyle="round,pad=0.06", fc="white", ec="none", alpha=0.84), zorder=5)
+                         arrowprops=dict(arrowstyle="-", color="#9CA3AF", lw=0.42),
+                         bbox=dict(boxstyle="round,pad=0.05", fc="white", ec="none", alpha=0.84), zorder=5)
 
-    ax1.text(-6.85, -4.65, "IMDI = 0\n(Inc = Mort)", fontsize=6.2, style="italic", color="#555555",
+    ax1.text(-6.90, -4.52, "Equal pooled\nmarginal EAPCs\n(Inc = Mort)", fontsize=5.8, style="italic", color="#555555",
              bbox=dict(boxstyle="round,pad=0.10", fc="white", ec="none", alpha=0.92))
-    ax1.set_xlim(-7.1, 2.0)
+    ax1.set_xlim(-7.1, 2.1)
     ax1.set_ylim(-6.1, 5.7)
     ax1.set_xlabel("Paired Early Mortality EAPC (%/yr, \u22642017)")
     ax1.set_ylabel("Paired Early Incidence EAPC (%/yr, \u22642017)")
-    ax1.set_title("A. 4-Quadrant Taxonomy (n = 33)", loc="left", pad=6)
-    ax1.legend(loc="lower right", frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=6.1)
+    ax1.set_title("A. 4-Quadrant Descriptive Map (n = 33)", loc="left", pad=6)
+    ax1.legend(loc="lower right", frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=5.6)
 
-    # Panel B
+    # Panel B: Signed marginal components (Corpus uteri rising mortality shown distinctly left of 0!)
     ax2 = fig.add_subplot(gs[0, 1])
     rising = df[df["quadrant"] != "Q4_Prevention_Decline"].sort_values("early_imdi_pp", ascending=True).reset_index(drop=True)
+    # Place Corpus uteri at y=0 (already lowest early_imdi_pp = +0.64!)
     yp = np.arange(len(rising))
     inc_part = rising["early_inc_eapc"].clip(lower=0).values
     mort_dec_part = (-rising["early_mort_eapc"]).clip(lower=0).values
+    mort_rise_part = rising["early_mort_eapc"].clip(lower=0).values
 
+    ax2.axvline(0, color="#333333", lw=0.8, zorder=2)
+    ax2.axhline(0.5, color="#BDBDBD", lw=0.7, ls=":", zorder=1)
     ax2.barh(yp, inc_part, height=0.64, color="#E69F00", edgecolor="white", lw=0.5, label="Incidence rise (+)", zorder=3)
     ax2.barh(yp, mort_dec_part, left=inc_part, height=0.64, color="#0072B2", edgecolor="white", lw=0.5, label="Mortality decline (\u2212)", zorder=3)
+    ax2.barh(yp, -mort_rise_part, height=0.64, color="#D55E00", edgecolor="white", lw=0.5, label="Mortality rise (+)", zorder=3)
 
     for i, r in rising.iterrows():
         tot_w = max(0.0, r["early_inc_eapc"]) + max(0.0, -r["early_mort_eapc"])
         qtag = r["quadrant"].split("_")[0]
         ds = r["diag_share_pct"]
-        txt = f"{qtag} | {ds:.0f}% inc." if r["early_mort_eapc"] <= 0 else f"Q1 | Mort +{r['early_mort_eapc']:.2f}%"
-        ax2.text(tot_w + 0.14, i, txt, va="center", ha="left", fontsize=6.2,
+        if r["early_mort_eapc"] <= 0:
+            if r["site"] == "Pancreas":
+                txt = f"Q3 (mixed) | {ds:.0f}% inc. share"
+            elif r["site"] == "Melanoma":
+                txt = f"Q2* | {ds:.0f}% inc. share"
+            else:
+                txt = f"{qtag} | {ds:.0f}% inc. share"
+        else:
+            gap = r["early_inc_eapc"] - r["early_mort_eapc"]
+            txt = f"Q1 | Mort +{r['early_mort_eapc']:.2f}% (gap +{gap:.2f})"
+        ax2.text(tot_w + 0.14, i, txt, va="center", ha="left", fontsize=5.8,
                  fontweight="bold" if qtag in ("Q1", "Q2") else "normal",
                  color="#9A3412" if qtag == "Q1" else ("#B45309" if qtag == "Q2" else "#1E3A8A"))
 
     ax2.set_yticks(yp)
-    ax2.set_yticklabels([slbl(x) for x in rising["label"]], fontsize=6.5)
-    ax2.set_xlim(0, 10.6)
+    ax2.set_yticklabels([slbl(x) for x in rising["label"]], fontsize=6.4)
+    ax2.set_xlim(-1.45, 14.2)
+    ax2.set_xticks([-1, 0, 2, 4, 6, 8, 10, 12, 14])
+    ax2.set_xticklabels(["+1*", "0", "2", "4", "6", "8", "10", "12", "14"])
     ax2.set_ylim(-0.7, len(rising) - 0.2)
-    ax2.set_xlabel("Divergence Decomposition (pp/yr)")
-    ax2.set_title("B. Diagnostic vs Therapy Share", loc="left", pad=6)
-    ax2.legend(loc="center right", bbox_to_anchor=(0.99, 0.17), frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=6.1)
+    ax2.set_xlabel("Pooled Marginal EAPC Components (%/yr; *left = mort. rise)")
+    ax2.set_title("B. Marginal Incidence vs Mortality Components", loc="left", pad=6)
+    ax2.legend(loc="center right", bbox_to_anchor=(0.995, 0.36), frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=5.5)
 
-    fig.suptitle("Strict \u22642017 Paired Overdiagnosis Decomposition (CI5plus \u00d7 WHO, 33 Nations)",
-                 fontsize=8.5, fontweight="bold", y=0.962)
+    fig.suptitle("Calendar-Aligned (\u22642017) Paired Incidence\u2013Mortality Decomposition (CI5plus \u00d7 WHO, 33 Populations)",
+                 fontsize=8.3, fontweight="bold", y=0.962)
     save_fig(fig, "Figure_3", sync_sub=True)
 
 
@@ -548,60 +584,65 @@ def make_figure5(master: dict):
     ax1.set_xlim(2019.65, 2024.35)
     ax1.set_ylabel("Pooled O/E Mortality Ratio\n(Random-Effects 95% CI)")
     ax1.set_xlabel("Calendar Year (*2024 Provisional Partial Reporting)")
-    ax1.set_title("A. Post-2017 & COVID-19 Pandemic Mortality Disruption Audit (n = 61 Nations)", loc="left", pad=6)
+    ax1.set_title("A. Post-2017 & COVID-19 Pandemic Mortality Disruption Audit (n = 61 Populations)", loc="left", pad=6)
     ax1.legend(loc="lower left", ncol=2, frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=6.1)
 
-    # Panel B (Bottom): Full 20-Spec Multiverse
-    ax2 = fig.add_axes([0.365, 0.055, 0.595, 0.495])
+    # Panel B (Bottom): 19 Colorectal-Specific Specifications + 1 Exploratory 4-Site Composite (S02)
+    ax2 = fig.add_axes([0.385, 0.055, 0.575, 0.495])
     ax2.axvline(0, color="#555555", lw=0.75, ls="--", zorder=1)
     p1 = float(mv.loc[mv["spec_id"] == "S01", "delta_rr_pct"].iloc[0])
     ax2.axvline(p1, color="#D55E00", lw=0.75, ls=":", alpha=0.85, zorder=1)
 
+    # Place S02 (exploratory 4-site composite, non-CRC) cleanly at the bottom separated by a dashed line!
+    mv_crc = mv[mv["spec_id"] != "S02"].copy()
+    mv_s02 = mv[mv["spec_id"] == "S02"].copy()
+    mv_ord = pd.concat([mv_crc, mv_s02], ignore_index=True)
+
     short_mv = {
-        "S01": "S01 Primary (75 nations, 20\u201349 vs 50\u201379)",
-        "S02": "S02 Q1 4-Site Non-Breast Composite",
-        "S03": "S03 Early bound 25\u201349 y",
-        "S04": "S04 Late bound 50\u201384 y",
+        "S01": "S01 Primary CRC (75 pop., 20\u201349 vs 50\u201379)",
+        "S02": "S02 Exploratory 4-site composite (non-CRC)",
+        "S03": "S03 Early bound 25\u201349 y (n=75)",
+        "S04": "S04 Late bound 50\u201384 y (n=75)",
         "S05": "S05 Strict WHO pop only (n=45)",
-        "S06": "S06 OLS on Segi\u2013Doll ASMR",
-        "S07": "S07 OLS on WHO-2000 ASMR",
-        "S08": "S08 Pre-COVID window (1994\u20132019)",
-        "S09": "S09 Uniform window (2000\u20132022)",
-        "S10": "S10 Recent acceleration (2008\u20132024)",
-        "S11": "S11 45-yr ICD-9 BTL + ICD-10 bridge",
-        "S12": "S12 Large nations (pop \u22652M, n=66)",
-        "S13": "S13 High-income countries (n=45)",
-        "S14": "S14 Middle-income countries (n=30)",
-        "S15": "S15 Male-only stratum",
-        "S16": "S16 Female-only stratum",
-        "S17": "S17 Excl. Americas (PAHO)",
-        "S18": "S18 Excl. Europe (EURO)",
-        "S19": "S19 Excl. Western Pacific (WPRO)",
+        "S06": "S06 OLS on Segi\u2013Doll ASMR (n=75)",
+        "S07": "S07 OLS on WHO-2000 ASMR (n=75)",
+        "S08": "S08 Pre-COVID 1994\u20132019 (\u226512y, n=74)",
+        "S09": "S09 Uniform 2000\u20132022 (\u226512y, n=75)",
+        "S10": "S10 Recent 17-yr 2008\u20132024 (\u226510y, n=71)",
+        "S11": "S11 45-yr ICD-9+10 bridge (\u226530y, n=63)",
+        "S12": "S12 Large pop. \u22652M (n=66)",
+        "S13": "S13 High-income populations (n=45)",
+        "S14": "S14 Middle-income populations (n=30)",
+        "S15": "S15 Male-only stratum (n=75)",
+        "S16": "S16 Female-only stratum (n=75)",
+        "S17": "S17 Excl. Americas (PAHO, n=51)",
+        "S18": "S18 Excl. Europe (EURO, n=38)",
+        "S19": "S19 Excl. Western Pacific (WPRO, n=68)",
         "S20": "S20 Excl. United States (n=74)",
     }
-    # Dedicated clean right-hand numeric column (x = 1.82) completely outside all error bars & vertical lines!
-    ym = np.arange(len(mv))[::-1]
-    for yi, (_, r) in zip(ym, mv.iterrows()):
+    ax2.axhline(0.55, color="#9CA3AF", lw=0.75, ls=":", zorder=1)
+    ym = np.arange(len(mv_ord))[::-1]
+    for yi, (_, r) in zip(ym, mv_ord.iterrows()):
         sid = r["spec_id"]
         d, lo, hi = r["delta_rr_pct"], r["delta_lo"], r["delta_hi"]
-        col = "#D55E00" if sid == "S01" else ("#0072B2" if d > 0 else "#6B7280")
-        mk = "D" if sid == "S01" else "o"
+        col = "#D55E00" if sid == "S01" else ("#7C3AED" if sid == "S02" else ("#0072B2" if d > 0 else "#6B7280"))
+        mk = "D" if sid == "S01" else ("s" if sid == "S02" else "o")
         ax2.errorbar(d, yi, xerr=[[d - lo], [hi - d]], fmt=mk, color=col, ms=4.4 if sid == "S01" else 3.7,
                      lw=1.15, capsize=1.8, zorder=4)
         ax2.text(1.80, yi, f"{fmt_signed(d)} [{fmt_signed(lo)}, {fmt_signed(hi)}]",
-                 va="center", ha="left", fontsize=6.1,
+                 va="center", ha="left", fontsize=6.0,
                  fontweight="bold" if sid in ("S01", "S10", "S13", "S14") else "normal", color="#1F2937", zorder=6)
 
     ax2.set_yticks(ym)
-    ax2.set_yticklabels([short_mv[s] for s in mv["spec_id"]], fontsize=6.4)
+    ax2.set_yticklabels([short_mv[s] for s in mv_ord["spec_id"]], fontsize=6.2)
     ax2.set_xlim(-0.75, 2.95)
     ax2.set_xticks([-0.5, 0.0, 0.5, 1.0, 1.5])
     ax2.set_ylim(-0.7, 19.7)
-    ax2.set_xlabel("Early-vs-Late Colorectal Divergence \u0394EAPC (%/yr, 95% CI)")
-    ax2.set_title("B. 20-Specification Multiverse Sensitivity Analysis", loc="left", pad=6)
+    ax2.set_xlabel("Early-vs-Late Divergence \u0394EAPC (%/yr, 95% CI)")
+    ax2.set_title("B. Colorectal Sensitivity Specifications (19 CRC) + Exploratory Composite (S02)", loc="left", pad=6)
 
-    fig.suptitle("Supplementary Figure S4. Post-2017 Pandemic Disruption Audit and 20-Specification Multiverse",
-                 fontsize=8.6, fontweight="bold", y=0.972)
+    fig.suptitle("Supplementary Figure S4. Post-2017 Pandemic Disruption Audit and Sensitivity Specifications",
+                 fontsize=8.5, fontweight="bold", y=0.972)
     save_fig(fig, "Figure_5", sync_sub=True)
 
 
@@ -639,13 +680,13 @@ def make_figure_s1(master: dict):
     med_n = hdi_d.get("Medium HDI", 0)
     nr_n = hdi_d.get("", 0)
     ax1.text(0.98, 0.96,
-             f"GLOBOCAN 2024 (186):\n"
-             f"Early: {e_c:.2f}M / {e_d:.2f}M\n"
-             f"Late: {l_c:.1f}M / {l_d:.2f}M\n"
+             f"GLOBOCAN 2024 (186; 74 matched*):\n"
+             f"20\u201349: {e_c:.2f}M / {e_d:.2f}M (cov 26.3%)\n"
+             f"50+: {l_c:.1f}M / {l_d:.2f}M (cov 44.4%)\n"
              f"HDI (75 WHO):\n"
              f"VH:{vh_n} | H:{hi_n} | M:{med_n} | NR:{nr_n}",
-             transform=ax1.transAxes, ha="right", va="top", fontsize=6.0,
-             bbox=dict(boxstyle="round,pad=0.28", fc="white", ec="#CCCCCC", alpha=0.98), zorder=5)
+             transform=ax1.transAxes, ha="right", va="top", fontsize=5.6,
+             bbox=dict(boxstyle="round,pad=0.26", fc="white", ec="#CCCCCC", alpha=0.98), zorder=5)
 
     # Panel B
     ax2 = fig.add_subplot(gs[0, 1])
@@ -669,8 +710,8 @@ def make_figure_s1(master: dict):
     ax2.legend(handles=[h_e, h_l], loc="center left", bbox_to_anchor=(0.01, 0.48),
                frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=6.3)
 
-    fig.suptitle("Supplementary Figure S1. Global Coverage and 45-Year Bridged Mortality Trends",
-                 fontsize=8.3, fontweight="bold", y=0.962)
+    fig.suptitle("Supplementary Figure S1. Surveillance Representation and 45-Year Bridged Mortality Trends",
+                 fontsize=8.2, fontweight="bold", y=0.962)
     save_fig(fig, "Figure_S1", sync_sub=False)
 
 
@@ -702,7 +743,7 @@ def make_figure_s2(master: dict):
     ax1.set_xlim(0.2, 5.30)
     ax1.set_ylim(-2.2, 10.6)
     ax1.set_xlabel("Matched-Age Cohort Incidence Rate Ratio")
-    ax1.set_title("A. Model-Free Cohort IRR (CI5plus)", loc="left", pad=6)
+    ax1.set_title("A. Model-Free Cohort IRR (11 Sites)", loc="left", pad=6)
     ax1.legend(loc="lower center", frameon=True, facecolor="white", framealpha=0.98, edgecolor="#CCCCCC", fontsize=6.0)
 
     # Panel B

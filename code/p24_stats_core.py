@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Core biostatistical estimators for Article 70.
+Core biostatistical estimators for Article 70 (P24 — International Journal of Epidemiology).
 All estimators are mathematically identical to independent R 4.5.3 implementations in 02b_r_p24_verify.R:
   1. Direct age-standardized rates (Segi-Doll 1960/1966 & WHO 2000-2025 standard populations)
   2. Quasi-Poisson age-adjusted log-linear EAPC/AAPC GLM (Pearson phi >= 1 dispersion scaling)
@@ -114,7 +114,7 @@ def fit_quasipoisson_eapc(
 
 
 def dersimonian_laird(yi: np.ndarray, sei: np.ndarray) -> Optional[Dict]:
-    """Exact DerSimonian-Laird random-effects meta-analysis."""
+    """Exact DerSimonian-Laird random-effects meta-analysis with 95% prediction interval."""
     yi = np.asarray(yi, dtype=float)
     sei = np.asarray(sei, dtype=float)
     mask = np.isfinite(yi) & np.isfinite(sei) & (sei > 0)
@@ -128,6 +128,7 @@ def dersimonian_laird(yi: np.ndarray, sei: np.ndarray) -> Optional[Dict]:
         est, se = float(yi[0]), float(sei[0])
         p = float(2.0 * stats.norm.sf(abs(est / se)))
         return {"k": 1, "est": est, "se": se, "ci_lo": est - 1.96 * se, "ci_hi": est + 1.96 * se,
+                "pi_lo": est - 1.96 * se, "pi_hi": est + 1.96 * se,
                 "pval": p, "tau2": 0.0, "I2": 0.0, "Q": 0.0}
     mu_fe = float(np.sum(wi * yi) / np.sum(wi))
     Q = float(np.sum(wi * ((yi - mu_fe) ** 2)))
@@ -140,12 +141,17 @@ def dersimonian_laird(yi: np.ndarray, sei: np.ndarray) -> Optional[Dict]:
     se = float(np.sqrt(1.0 / np.sum(w_re)))
     z = est / se
     pval = float(2.0 * stats.norm.sf(abs(z)))
+    # 95% prediction interval via t_{k-2} distribution (IntHout et al. / Higgins et al.)
+    t_crit = float(stats.t.ppf(0.975, df=max(1, k - 2))) if k >= 3 else 1.96
+    pi_sd = float(np.sqrt(tau2 + se ** 2))
     return {
         "k": int(k),
         "est": est,
         "se": se,
         "ci_lo": float(est - 1.96 * se),
         "ci_hi": float(est + 1.96 * se),
+        "pi_lo": float(est - t_crit * pi_sd),
+        "pi_hi": float(est + t_crit * pi_sd),
         "pval": pval,
         "tau2": float(tau2),
         "I2": float(I2),
@@ -263,8 +269,38 @@ def fit_holford_apc(
             "n_events": float(df.loc[df["coh_idx"] == k, "events"].sum()),
         })
 
-    # 3. Identifiable Local Drifts (exact age-specific log-linear Poisson slopes per 5-yr age group!)
+    # 3. True Joint QR-APC Rosenberg (2014) Identifiable Local Drifts with exact joint delta-method 95% CIs!
+    # For age a, fitted log-rate across periods p=0..P-1 has linear period slope:
+    #   b_local(a) = (1 / step_years) * (beta_net + sum_p w_p * Qc[(A-1-a)+p, :] @ gamma_c)
+    # where w_p = (p - mean(p)) / sum((p - mean(p))^2) (orthogonal period curvature Qp sums to 0!).
+    p_grid = np.arange(P, dtype=float)
+    p_c = p_grid - p_grid.mean()
+    w_p = p_c / float(np.sum(p_c ** 2))
+    age_band_map = df.groupby("age_idx")["age_band"].first().to_dict()
+    age_mid_map = df.groupby("age_idx")["age_mid"].first().to_dict()
+
     local_drifts = []
+    for ai in range(A):
+        v = np.zeros(X.shape[1], dtype=float)
+        v[2] = 1.0 / step_years
+        c_indices = (A - 1 - ai) + np.arange(P, dtype=int)
+        v[c_start:] = (w_p @ Qc[c_indices, :]) / step_years
+        ba = float(v @ res.params)
+        sea = float(np.sqrt(max(0.0, float(v @ cov_qp @ v))))
+        local_drifts.append({
+            "age_idx": int(ai),
+            "age_band": str(age_band_map[ai]),
+            "age_mid": float(age_mid_map[ai]),
+            "beta": ba,
+            "se": sea,
+            "drift_pct": float(100.0 * (np.exp(ba) - 1.0)),
+            "drift_lo": float(100.0 * (np.exp(ba - 1.96 * sea) - 1.0)),
+            "drift_hi": float(100.0 * (np.exp(ba + 1.96 * sea) - 1.0)),
+            "pval": float(2.0 * stats.norm.sf(abs(ba / sea))) if sea > 0 else np.nan,
+        })
+
+    # 3b. Cross-check: separate 5-yr age-stratified 2-parameter quasi-Poisson log-linear slopes
+    local_drifts_stratified_qp = []
     for ai in range(A):
         sub_a = df[df["age_idx"] == ai].copy()
         if len(sub_a) < 4 or sub_a["events"].sum() < 20:
@@ -278,7 +314,7 @@ def fit_holford_apc(
         phia = max(1.0, float(np.sum(((ya - mua) ** 2) / mua)) / max(1, len(ya) - 2))
         ba = float(ra.params[1])
         sea = float(ra.bse[1]) * np.sqrt(phia)
-        local_drifts.append({
+        local_drifts_stratified_qp.append({
             "age_idx": int(ai),
             "age_band": str(sub_a["age_band"].iloc[0]),
             "age_mid": float(sub_a["age_mid"].iloc[0]),
@@ -306,6 +342,7 @@ def fit_holford_apc(
         "ref_cohort_year": int(round(coh_years[ref_idx])),
         "cohort_curvature": coh_curve,
         "local_drifts": local_drifts,
+        "local_drifts_stratified_qp": local_drifts_stratified_qp,
         "total_events": float(y.sum()),
     }
 

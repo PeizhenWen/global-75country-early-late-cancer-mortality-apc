@@ -194,7 +194,9 @@ def run_module1_mortality(
                 "eapc": float(100.0 * (np.exp(d["est"]) - 1.0)),
                 "lo": float(100.0 * (np.exp(d["ci_lo"]) - 1.0)),
                 "hi": float(100.0 * (np.exp(d["ci_hi"]) - 1.0)),
-                "p": d["pval"], "I2": d["I2"], "beta": d["est"], "se": d["se"],
+                "pi_lo": float(100.0 * (np.exp(d["pi_lo"]) - 1.0)),
+                "pi_hi": float(100.0 * (np.exp(d["pi_hi"]) - 1.0)),
+                "p": d["pval"], "I2": d["I2"], "tau2": d["tau2"], "beta": d["est"], "se": d["se"],
             }
         pe, pl, pd_res = _b2p(dl_e), _b2p(dl_l), _b2p(dl_d)
         # Also exact linear pp/yr DL pooling of delta_eapc for direct additive interpretability
@@ -205,10 +207,16 @@ def run_module1_mortality(
             "n_countries": int(len(sub)),
             "deaths_early_total": float(sub["events_early"].sum()),
             "deaths_late_total": float(sub["events_late"].sum()),
-            "early_eapc": pe["eapc"], "early_lo": pe["lo"], "early_hi": pe["hi"], "early_p": pe["p"], "early_I2": pe["I2"],
-            "late_eapc": pl["eapc"], "late_lo": pl["lo"], "late_hi": pl["hi"], "late_p": pl["p"], "late_I2": pl["I2"],
+            "early_eapc": pe["eapc"], "early_lo": pe["lo"], "early_hi": pe["hi"],
+            "early_pi_lo": pe["pi_lo"], "early_pi_hi": pe["pi_hi"], "early_tau2": pe["tau2"],
+            "early_p": pe["p"], "early_I2": pe["I2"],
+            "late_eapc": pl["eapc"], "late_lo": pl["lo"], "late_hi": pl["hi"],
+            "late_pi_lo": pl["pi_lo"], "late_pi_hi": pl["pi_hi"], "late_tau2": pl["tau2"],
+            "late_p": pl["p"], "late_I2": pl["I2"],
             "delta_beta": pd_res["beta"], "delta_se": pd_res["se"],
-            "delta_rr_pct": pd_res["eapc"], "delta_rr_lo": pd_res["lo"], "delta_rr_hi": pd_res["hi"], "delta_p": pd_res["p"], "delta_I2": pd_res["I2"],
+            "delta_rr_pct": pd_res["eapc"], "delta_rr_lo": pd_res["lo"], "delta_rr_hi": pd_res["hi"],
+            "delta_pi_lo": pd_res["pi_lo"], "delta_pi_hi": pd_res["pi_hi"], "delta_tau2": pd_res["tau2"],
+            "delta_p": pd_res["p"], "delta_I2": pd_res["I2"],
             "delta_eapc_pp": dl_d_pp["est"], "delta_pp_lo": dl_d_pp["ci_lo"], "delta_pp_hi": dl_d_pp["ci_hi"], "delta_pp_p": dl_d_pp["pval"],
             "pct_countries_early_pos": float(100.0 * (sub["eapc_early"] > 0).mean()),
             "pct_countries_delta_pos": float(100.0 * (sub["delta_beta"] > 0).mean()),
@@ -254,14 +262,26 @@ def run_module1_mortality(
             "early_eapc": float(100.0 * (np.exp(de["est"]) - 1.0)),
             "early_lo": float(100.0 * (np.exp(de["ci_lo"]) - 1.0)),
             "early_hi": float(100.0 * (np.exp(de["ci_hi"]) - 1.0)),
+            "early_pi_lo": float(100.0 * (np.exp(de["pi_lo"]) - 1.0)),
+            "early_pi_hi": float(100.0 * (np.exp(de["pi_hi"]) - 1.0)),
+            "early_tau2": float(de["tau2"]),
+            "early_I2": float(de["I2"]),
             "early_p": de["pval"],
             "late_eapc": float(100.0 * (np.exp(dl["est"]) - 1.0)),
             "late_lo": float(100.0 * (np.exp(dl["ci_lo"]) - 1.0)),
             "late_hi": float(100.0 * (np.exp(dl["ci_hi"]) - 1.0)),
+            "late_pi_lo": float(100.0 * (np.exp(dl["pi_lo"]) - 1.0)),
+            "late_pi_hi": float(100.0 * (np.exp(dl["pi_hi"]) - 1.0)),
+            "late_tau2": float(dl["tau2"]),
+            "late_I2": float(dl["I2"]),
             "late_p": dl["pval"],
             "delta_rr_pct": float(100.0 * (np.exp(dd["est"]) - 1.0)),
             "delta_lo": float(100.0 * (np.exp(dd["ci_lo"]) - 1.0)),
             "delta_hi": float(100.0 * (np.exp(dd["ci_hi"]) - 1.0)),
+            "delta_pi_lo": float(100.0 * (np.exp(dd["pi_lo"]) - 1.0)),
+            "delta_pi_hi": float(100.0 * (np.exp(dd["pi_hi"]) - 1.0)),
+            "delta_tau2": float(dd["tau2"]),
+            "delta_I2": float(dd["I2"]),
             "delta_p": dd["pval"],
             "pct_delta_pos": float(100.0 * (cdf["db"] > 0).mean()),
         }
@@ -398,8 +418,9 @@ def run_module2_apc(ci5_long40: pd.DataFrame, mort_agg: pd.DataFrame, icd9_agg: 
     key_apc_sites = [
         "Colorectum", "Pancreas", "Corpus_uteri", "Liver", "Gallbladder",
         "Thyroid", "Kidney", "Prostate", "Melanoma", "Testis",
-        "Breast", "Ovary", "NHL", "Myeloma", "Leukaemia",
-        "Lung", "Stomach", "Cervix", "Bladder", "Oesophagus", "Brain_CNS",
+        "Breast", "Ovary", "NHL", "Hodgkin", "Myeloma", "Leukaemia",
+        "Lung", "Larynx", "Stomach", "Cervix", "Bladder", "Oesophagus",
+        "Oral_pharynx", "Brain_CNS",
     ]
     for sid in key_apc_sites:
         lex_i = _build_lexis(c40, sid, p_inc_40, "events")
@@ -423,7 +444,7 @@ def run_module2_apc(ci5_long40: pd.DataFrame, mort_agg: pd.DataFrame, icd9_agg: 
                         })
                 fit_i["nonparametric_cohort_irr"] = np_irrs
                 apc_inc_40[sid] = fit_i
-                if sid in ("Colorectum", "Pancreas", "Corpus_uteri", "Thyroid", "Kidney", "Lung", "Breast"):
+                if sid in ("Colorectum", "Pancreas", "Corpus_uteri", "Thyroid", "Kidney", "Lung", "Breast", "Hodgkin", "Oral_pharynx", "Larynx"):
                     tmp = lex_i.copy()
                     tmp["series"] = f"inc40_{sid}"
                     r_lexis_export.append(tmp)
@@ -434,6 +455,10 @@ def run_module2_apc(ci5_long40: pd.DataFrame, mort_agg: pd.DataFrame, icd9_agg: 
             if fit_m25:
                 fit_m25["n_countries"] = int(lex_m25["n_countries"].iloc[0])
                 apc_mort_25[sid] = fit_m25
+                if sid in ("Colorectum", "Corpus_uteri", "Breast", "Lung"):
+                    tmp = lex_m25.copy()
+                    tmp["series"] = f"mort25_{sid}"
+                    r_lexis_export.append(tmp)
 
         if len(SITE_META[sid]["btl9"]) > 0:
             lex_m45 = _build_lexis(m45_df, sid, p_mort_45, "events")
@@ -1019,10 +1044,22 @@ def run_module5_covid_multiverse_globocan(
         return {
             "spec_id": spec_id, "label": label, "n_countries": int(len(rdf)),
             "early_eapc": float(100.0 * (np.exp(de["est"]) - 1.0)),
+            "early_lo": float(100.0 * (np.exp(de["ci_lo"]) - 1.0)),
+            "early_hi": float(100.0 * (np.exp(de["ci_hi"]) - 1.0)),
+            "early_tau2": float(de["tau2"]),
+            "early_I2": float(de["I2"]),
+            "early_pi_lo": float(100.0 * (np.exp(de["pi_lo"]) - 1.0)),
+            "early_pi_hi": float(100.0 * (np.exp(de["pi_hi"]) - 1.0)),
             "late_eapc": float(100.0 * (np.exp(dl["est"]) - 1.0)),
+            "late_lo": float(100.0 * (np.exp(dl["ci_lo"]) - 1.0)),
+            "late_hi": float(100.0 * (np.exp(dl["ci_hi"]) - 1.0)),
             "delta_rr_pct": float(100.0 * (np.exp(dd["est"]) - 1.0)),
             "delta_lo": float(100.0 * (np.exp(dd["ci_lo"]) - 1.0)),
             "delta_hi": float(100.0 * (np.exp(dd["ci_hi"]) - 1.0)),
+            "delta_tau2": float(dd["tau2"]),
+            "delta_I2": float(dd["I2"]),
+            "delta_pi_lo": float(100.0 * (np.exp(dd["pi_lo"]) - 1.0)),
+            "delta_pi_hi": float(100.0 * (np.exp(dd["pi_hi"]) - 1.0)),
             "delta_p": dd["pval"],
             "pct_delta_pos": float(100.0 * (rdf["db"] > 0).mean()),
         }

@@ -152,11 +152,17 @@ for (ser in unique(lex_all$series)) {
   parts <- strsplit(ser, "_", fixed = TRUE)[[1]]
   prefix <- parts[1]
   sid <- paste(parts[-1], collapse = "_")
-  py_apc <- if (prefix == "inc40") master$module2_apc$inc_40yr_1978_2017[[sid]] else master$module2_apc$mort_45yr_1980_2024[[sid]]
+  py_apc <- if (prefix == "inc40") {
+    master$module2_apc$inc_40yr_1978_2017[[sid]]
+  } else if (prefix == "mort25") {
+    master$module2_apc$mort_25yr_2000_2024[[sid]]
+  } else {
+    master$module2_apc$mort_45yr_1980_2024[[sid]]
+  }
   if (!is.null(py_apc)) {
     add_check("M2_Holford_APC", paste0(ser, "_net_drift"), py_apc$net_drift_pct, net_pct_r, tol = 1e-3)
     add_check("M2_Holford_APC", paste0(ser, "_wald_chi2"), py_apc$wald_coh_curv_chi2, wald_chi2_r, tol = 1e-2)
-    # Check CRR for cohort nearest 1985 vs reference cohort!
+    # Check CRR for cohort nearest 1980 vs reference cohort!
     cc_df <- py_apc$cohort_curvature
     ref_yr <- py_apc$ref_cohort_year
     coh_map <- tapply(df$cohort_mid, df$coh_idx, function(z) z[1])
@@ -168,6 +174,25 @@ for (ser in unique(lex_all$series)) {
     py_crr <- cc_df$crr[cc_df$coh_idx == (chk_i - 1)]
     if (length(py_crr) == 1) {
       add_check("M2_Holford_APC", paste0(ser, "_crr_1980vs1950"), py_crr, crr_r, tol = 1e-3)
+    }
+    # Verify exact Joint QR-APC Rosenberg (2014) Local Drifts & joint delta-method SEs across key age bands!
+    p_grid <- 0:(P - 1)
+    p_c <- p_grid - mean(p_grid)
+    w_p <- p_c / sum(p_c^2)
+    ld_df <- py_apc$local_drifts
+    for (ai in c(2, 3, 4, 6)) {  # 30-34, 35-39, 40-44, 50-54
+      v <- rep(0.0, ncol(X))
+      v[3] <- 1.0 / 5.0
+      c_idx_r <- (A - 1 - ai) + p_grid + 1  # 1-based row indices in bc$Q
+      v[c_start:ncol(X)] <- as.numeric(crossprod(w_p, bc$Q[c_idx_r, , drop = FALSE])) / 5.0
+      b_loc_r <- as.numeric(sum(v * unname(fit$coefficients)))
+      se_loc_r <- sqrt(max(0.0, as.numeric(t(v) %*% cov_qp %*% v)))
+      drift_r <- 100 * (exp(b_loc_r) - 1)
+      row_ld <- ld_df[ld_df$age_idx == ai, ]
+      if (nrow(row_ld) == 1) {
+        add_check("M2_Rosenberg_LocalDrift", paste0(ser, "_age", ai, "_drift_pct"), row_ld$drift_pct, drift_r, tol = 1e-4)
+        add_check("M2_Rosenberg_LocalDrift", paste0(ser, "_age", ai, "_se"), row_ld$se, se_loc_r, tol = 1e-4)
+      }
     }
   }
 }
